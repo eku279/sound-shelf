@@ -94,7 +94,7 @@ const A=new Audio();A.preload='auto';
 const wave=w=>{const s=document.createElementNS(NS,'svg'),p=document.createElementNS(NS,'path');s.setAttribute('viewBox','0 0 36 36');s.setAttribute('preserveAspectRatio','none');s.setAttribute('aria-hidden','true');
  p.setAttribute('d',[...w].map((c,i)=>{const h=Math.max(.6,parseInt(c,36)/2);return `M${i+.5} ${18-h}V${18+h}`}).join(''));s.append(p);return s};
 const ok=g=>{const q=$('#q').value.trim().toLowerCase();return(!sec||sec===g.section)&&(!q||[g.en,g.uk,g.when,g.when_uk,g.id].join(' ').toLowerCase().includes(q))};
-const sum=t=>({yes:'yes',no:'no'})[marks[t.id]]||(t.status==='waiting'?'':t.status);
+const sum=t=>({yes:'yes',no:'no'})[marks[t.id]]||(t.status==='no'?'no':'');
 const time=t=>L==='uk'?(t.seconds<1?t.seconds.toFixed(1).replace('.',','):Math.round(t.seconds))+' с':(t.seconds<1?t.seconds.toFixed(1):Math.round(t.seconds))+' s';
 function rows(){
  if(!S)return;const box=$('#list');box.replaceChildren();let n=0;

@@ -52,7 +52,7 @@
     {
      "id": "page-turn-1",
      "file": "sounds/page-turn-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.37,
      "hit": 1.361,
      "loudness": -23.5,
@@ -68,7 +68,7 @@
     {
      "id": "page-turn-2",
      "file": "sounds/page-turn-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.28,
      "hit": 0.822,
      "loudness": -20.0,
@@ -84,7 +84,7 @@
     {
      "id": "page-turn-3",
      "file": "sounds/page-turn-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 5.0,
      "hit": 2.083,
      "loudness": -20.6,
@@ -100,7 +100,7 @@
     {
      "id": "page-turn-4",
      "file": "sounds/page-turn-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.41,
      "hit": 0.042,
      "loudness": -24.5,
@@ -128,7 +128,7 @@
     {
      "id": "pages-1",
      "file": "sounds/pages-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 4.53,
      "hit": 1.73,
      "loudness": -28.3,
@@ -144,7 +144,7 @@
     {
      "id": "pages-2",
      "file": "sounds/pages-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 7.52,
      "hit": 4.955,
      "loudness": -24.7,
@@ -160,7 +160,7 @@
     {
      "id": "pages-3",
      "file": "sounds/pages-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.92,
      "hit": 3.494,
      "loudness": -21.3,
@@ -176,7 +176,7 @@
     {
      "id": "pages-4",
      "file": "sounds/pages-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 5.55,
      "hit": 1.934,
      "loudness": -24.5,
@@ -204,7 +204,7 @@
     {
      "id": "book-open-1",
      "file": "sounds/book-open-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.15,
      "hit": 0.062,
      "loudness": -20.8,
@@ -232,7 +232,7 @@
     {
      "id": "book-close-1",
      "file": "sounds/book-close-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.23,
      "hit": 0.079,
      "loudness": -20.0,
@@ -248,7 +248,7 @@
     {
      "id": "book-close-2",
      "file": "sounds/book-close-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.23,
      "hit": 0.068,
      "loudness": -20.0,
@@ -276,7 +276,7 @@
     {
      "id": "book-down-1",
      "file": "sounds/book-down-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.61,
      "hit": 0.184,
      "loudness": -20.0,
@@ -292,7 +292,7 @@
     {
      "id": "book-down-2",
      "file": "sounds/book-down-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.7,
      "hit": 0.123,
      "loudness": -20.0,
@@ -320,7 +320,7 @@
     {
      "id": "paper-slide-1",
      "file": "sounds/paper-slide-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.42,
      "hit": 1.705,
      "loudness": -20.0,
@@ -336,7 +336,7 @@
     {
      "id": "paper-slide-2",
      "file": "sounds/paper-slide-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.14,
      "hit": 0.014,
      "loudness": -20.0,
@@ -352,7 +352,7 @@
     {
      "id": "paper-slide-3",
      "file": "sounds/paper-slide-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.53,
      "hit": 0.348,
      "loudness": -20.0,
@@ -380,7 +380,7 @@
     {
      "id": "paper-tear-1",
      "file": "sounds/paper-tear-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.43,
      "hit": 0.148,
      "loudness": -20.0,
@@ -408,7 +408,7 @@
     {
      "id": "paper-crumple-1",
      "file": "sounds/paper-crumple-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.15,
      "hit": 0.161,
      "loudness": -22.4,
@@ -436,7 +436,7 @@
     {
      "id": "writing-1",
      "file": "sounds/writing-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.97,
      "hit": 7.502,
      "loudness": -20.0,
@@ -452,7 +452,7 @@
     {
      "id": "writing-2",
      "file": "sounds/writing-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 7.44,
      "hit": 6.866,
      "loudness": -20.0,
@@ -468,7 +468,7 @@
     {
      "id": "writing-3",
      "file": "sounds/writing-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 9.0,
      "hit": 2.76,
      "loudness": -20.0,
@@ -496,7 +496,7 @@
     {
      "id": "line-drawn-1",
      "file": "sounds/line-drawn-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.54,
      "hit": 0.165,
      "loudness": -20.0,
@@ -512,7 +512,7 @@
     {
      "id": "line-drawn-2",
      "file": "sounds/line-drawn-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.73,
      "hit": 0.19,
      "loudness": -20.0,
@@ -540,7 +540,7 @@
     {
      "id": "card-down-1",
      "file": "sounds/card-down-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.6,
      "hit": 0.336,
      "loudness": -21.9,
@@ -556,7 +556,7 @@
     {
      "id": "card-down-2",
      "file": "sounds/card-down-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.27,
      "hit": 0.165,
      "loudness": -24.3,
@@ -584,7 +584,7 @@
     {
      "id": "door-open-1",
      "file": "sounds/door-open-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.92,
      "hit": 0.203,
      "loudness": -20.0,
@@ -600,7 +600,7 @@
     {
      "id": "door-open-2",
      "file": "sounds/door-open-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.37,
      "hit": 0.052,
      "loudness": -20.0,
@@ -628,7 +628,7 @@
     {
      "id": "door-close-1",
      "file": "sounds/door-close-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.76,
      "hit": 0.049,
      "loudness": -20.0,
@@ -644,7 +644,7 @@
     {
      "id": "door-close-2",
      "file": "sounds/door-close-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.47,
      "hit": 0.206,
      "loudness": -20.0,
@@ -672,7 +672,7 @@
     {
      "id": "creak-1",
      "file": "sounds/creak-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.61,
      "hit": 0.378,
      "loudness": -20.0,
@@ -688,7 +688,7 @@
     {
      "id": "creak-2",
      "file": "sounds/creak-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.77,
      "hit": 0.568,
      "loudness": -20.0,
@@ -704,7 +704,7 @@
     {
      "id": "creak-3",
      "file": "sounds/creak-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.65,
      "hit": 0.962,
      "loudness": -20.0,
@@ -720,7 +720,7 @@
     {
      "id": "creak-4",
      "file": "sounds/creak-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.41,
      "hit": 1.07,
      "loudness": -24.9,
@@ -748,7 +748,7 @@
     {
      "id": "gate-1",
      "file": "sounds/gate-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.36,
      "hit": 0.163,
      "loudness": -20.0,
@@ -764,7 +764,7 @@
     {
      "id": "gate-2",
      "file": "sounds/gate-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.86,
      "hit": 2.293,
      "loudness": -20.0,
@@ -792,7 +792,7 @@
     {
      "id": "latch-1",
      "file": "sounds/latch-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.21,
      "hit": 0.041,
      "loudness": -20.0,
@@ -808,7 +808,7 @@
     {
      "id": "latch-2",
      "file": "sounds/latch-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.33,
      "hit": 0.053,
      "loudness": -23.2,
@@ -824,7 +824,7 @@
     {
      "id": "latch-3",
      "file": "sounds/latch-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.9,
      "hit": 0.097,
      "loudness": -20.0,
@@ -840,7 +840,7 @@
     {
      "id": "latch-4",
      "file": "sounds/latch-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.28,
      "hit": 0.212,
      "loudness": -20.3,
@@ -868,7 +868,7 @@
     {
      "id": "knock-1",
      "file": "sounds/knock-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.08,
      "hit": 0.8,
      "loudness": -20.0,
@@ -884,7 +884,7 @@
     {
      "id": "knock-2",
      "file": "sounds/knock-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.28,
      "hit": 0.751,
      "loudness": -20.0,
@@ -900,7 +900,7 @@
     {
      "id": "knock-3",
      "file": "sounds/knock-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.12,
      "hit": 0.378,
      "loudness": -20.0,
@@ -928,7 +928,7 @@
     {
      "id": "pottery-1",
      "file": "sounds/pottery-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.9,
      "hit": 0.528,
      "loudness": -20.0,
@@ -944,7 +944,7 @@
     {
      "id": "pottery-2",
      "file": "sounds/pottery-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.37,
      "hit": 1.586,
      "loudness": -20.0,
@@ -960,7 +960,7 @@
     {
      "id": "pottery-3",
      "file": "sounds/pottery-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.26,
      "hit": 0.112,
      "loudness": -20.0,
@@ -988,7 +988,7 @@
     {
      "id": "pour-1",
      "file": "sounds/pour-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 7.07,
      "hit": 3.558,
      "loudness": -23.2,
@@ -1004,7 +1004,7 @@
     {
      "id": "pour-2",
      "file": "sounds/pour-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.21,
      "hit": 0.283,
      "loudness": -20.0,
@@ -1032,7 +1032,7 @@
     {
      "id": "coins-1",
      "file": "sounds/coins-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.57,
      "hit": 0.017,
      "loudness": -21.9,
@@ -1048,7 +1048,7 @@
     {
      "id": "coins-2",
      "file": "sounds/coins-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.73,
      "hit": 0.113,
      "loudness": -20.0,
@@ -1064,7 +1064,7 @@
     {
      "id": "coins-3",
      "file": "sounds/coins-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.58,
      "hit": 0.014,
      "loudness": -21.6,
@@ -1080,7 +1080,7 @@
     {
      "id": "coins-4",
      "file": "sounds/coins-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.95,
      "hit": 0.757,
      "loudness": -21.0,
@@ -1096,7 +1096,7 @@
     {
      "id": "coins-5",
      "file": "sounds/coins-5.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.65,
      "hit": 0.067,
      "loudness": -20.0,
@@ -1124,7 +1124,7 @@
     {
      "id": "cloth-1",
      "file": "sounds/cloth-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.38,
      "hit": 0.083,
      "loudness": -20.0,
@@ -1168,7 +1168,7 @@
     {
      "id": "leather-1",
      "file": "sounds/leather-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.27,
      "hit": 0.142,
      "loudness": -20.0,
@@ -1212,7 +1212,7 @@
     {
      "id": "chain-1",
      "file": "sounds/chain-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.38,
      "hit": 0.074,
      "loudness": -20.0,
@@ -1228,7 +1228,7 @@
     {
      "id": "chain-2",
      "file": "sounds/chain-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.76,
      "hit": 0.075,
      "loudness": -20.0,
@@ -1256,7 +1256,7 @@
     {
      "id": "rope-1",
      "file": "sounds/rope-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.53,
      "hit": 0.194,
      "loudness": -20.0,
@@ -1272,7 +1272,7 @@
     {
      "id": "rope-2",
      "file": "sounds/rope-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.5,
      "hit": 2.44,
      "loudness": -20.0,
@@ -1300,7 +1300,7 @@
     {
      "id": "hammer-1",
      "file": "sounds/hammer-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.23,
      "hit": 0.014,
      "loudness": -20.0,
@@ -1316,7 +1316,7 @@
     {
      "id": "hammer-2",
      "file": "sounds/hammer-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.6,
      "hit": 0.009,
      "loudness": -20.0,
@@ -1344,7 +1344,7 @@
     {
      "id": "carving-1",
      "file": "sounds/carving-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.65,
      "hit": 3.715,
      "loudness": -20.0,
@@ -1360,7 +1360,7 @@
     {
      "id": "carving-2",
      "file": "sounds/carving-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 5.24,
      "hit": 0.575,
      "loudness": -20.0,
@@ -1388,7 +1388,7 @@
     {
      "id": "chop-1",
      "file": "sounds/chop-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.23,
      "hit": 0.05,
      "loudness": -20.0,
@@ -1416,7 +1416,7 @@
     {
      "id": "saw-1",
      "file": "sounds/saw-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 9.0,
      "hit": 5.905,
      "loudness": -20.0,
@@ -1432,7 +1432,7 @@
     {
      "id": "saw-2",
      "file": "sounds/saw-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.61,
      "hit": 1.39,
      "loudness": -20.0,
@@ -1460,7 +1460,7 @@
     {
      "id": "grain-1",
      "file": "sounds/grain-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 9.01,
      "hit": 5.817,
      "loudness": -20.0,
@@ -1488,7 +1488,7 @@
     {
      "id": "mill-1",
      "file": "sounds/mill-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -1516,7 +1516,7 @@
     {
      "id": "stones-1",
      "file": "sounds/stones-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.47,
      "hit": 0.047,
      "loudness": -21.7,
@@ -1532,7 +1532,7 @@
     {
      "id": "stones-2",
      "file": "sounds/stones-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.72,
      "hit": 0.122,
      "loudness": -20.0,
@@ -1548,7 +1548,7 @@
     {
      "id": "stones-3",
      "file": "sounds/stones-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.65,
      "hit": 0.249,
      "loudness": -21.4,
@@ -1564,7 +1564,7 @@
     {
      "id": "stones-4",
      "file": "sounds/stones-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.81,
      "hit": 0.416,
      "loudness": -21.2,
@@ -1580,7 +1580,7 @@
     {
      "id": "stones-5",
      "file": "sounds/stones-5.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.13,
      "hit": 0.601,
      "loudness": -21.8,
@@ -1608,7 +1608,7 @@
     {
      "id": "rockfall-1",
      "file": "sounds/rockfall-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.32,
      "hit": 0.011,
      "loudness": -21.1,
@@ -1636,7 +1636,7 @@
     {
      "id": "plank-1",
      "file": "sounds/plank-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.43,
      "hit": 0.028,
      "loudness": -20.0,
@@ -1652,7 +1652,7 @@
     {
      "id": "plank-3",
      "file": "sounds/plank-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.58,
      "hit": 0.19,
      "loudness": -20.0,
@@ -1680,7 +1680,7 @@
     {
      "id": "blade-1",
      "file": "sounds/blade-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.4,
      "hit": 0.106,
      "loudness": -20.0,
@@ -1708,7 +1708,7 @@
     {
      "id": "bowstring-1",
      "file": "sounds/bowstring-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.92,
      "hit": 0.322,
      "loudness": -20.0,
@@ -1724,7 +1724,7 @@
     {
      "id": "bowstring-2",
      "file": "sounds/bowstring-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.36,
      "hit": 0.165,
      "loudness": -20.0,
@@ -1752,7 +1752,7 @@
     {
      "id": "step-dirt-1",
      "file": "sounds/step-dirt-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.43,
      "hit": 0.025,
      "loudness": -20.0,
@@ -1768,7 +1768,7 @@
     {
      "id": "step-dirt-2",
      "file": "sounds/step-dirt-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.52,
      "hit": 0.207,
      "loudness": -20.5,
@@ -1784,7 +1784,7 @@
     {
      "id": "step-dirt-3",
      "file": "sounds/step-dirt-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.5,
      "hit": 0.019,
      "loudness": -20.0,
@@ -1812,7 +1812,7 @@
     {
      "id": "walk-gravel-1",
      "file": "sounds/walk-gravel-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 9.07,
      "hit": 1.308,
      "loudness": -20.1,
@@ -1828,7 +1828,7 @@
     {
      "id": "walk-gravel-2",
      "file": "sounds/walk-gravel-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 7.97,
      "hit": 5.428,
      "loudness": -20.0,
@@ -1856,7 +1856,7 @@
     {
      "id": "walk-leaves-1",
      "file": "sounds/walk-leaves-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 9.07,
      "hit": 8.145,
      "loudness": -25.2,
@@ -1884,7 +1884,7 @@
     {
      "id": "step-stone-1",
      "file": "sounds/step-stone-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.18,
      "hit": 0.008,
      "loudness": -20.0,
@@ -1900,7 +1900,7 @@
     {
      "id": "step-stone-2",
      "file": "sounds/step-stone-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.17,
      "hit": 0.008,
      "loudness": -20.0,
@@ -1916,7 +1916,7 @@
     {
      "id": "step-stone-3",
      "file": "sounds/step-stone-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.14,
      "hit": 0.007,
      "loudness": -22.5,
@@ -1944,7 +1944,7 @@
     {
      "id": "steps-hall-1",
      "file": "sounds/steps-hall-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 5.06,
      "hit": 4.034,
      "loudness": -20.0,
@@ -1972,7 +1972,7 @@
     {
      "id": "crowd-1",
      "file": "sounds/crowd-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2000,7 +2000,7 @@
     {
      "id": "step-wood-1",
      "file": "sounds/step-wood-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.19,
      "hit": 0.008,
      "loudness": -22.0,
@@ -2016,7 +2016,7 @@
     {
      "id": "step-wood-2",
      "file": "sounds/step-wood-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.2,
      "hit": 0.008,
      "loudness": -20.3,
@@ -2032,7 +2032,7 @@
     {
      "id": "step-wood-3",
      "file": "sounds/step-wood-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.18,
      "hit": 0.01,
      "loudness": -20.0,
@@ -2060,7 +2060,7 @@
     {
      "id": "oars-1",
      "file": "sounds/oars-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.4,
      "hit": 0.121,
      "loudness": -20.0,
@@ -2076,7 +2076,7 @@
     {
      "id": "oars-2",
      "file": "sounds/oars-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.91,
      "hit": 0.059,
      "loudness": -20.0,
@@ -2104,7 +2104,7 @@
     {
      "id": "splash-1",
      "file": "sounds/splash-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.94,
      "hit": 0.157,
      "loudness": -22.8,
@@ -2120,7 +2120,7 @@
     {
      "id": "splash-2",
      "file": "sounds/splash-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.96,
      "hit": 0.029,
      "loudness": -21.5,
@@ -2136,7 +2136,7 @@
     {
      "id": "splash-3",
      "file": "sounds/splash-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.57,
      "hit": 0.03,
      "loudness": -21.9,
@@ -2164,7 +2164,7 @@
     {
      "id": "water-1",
      "file": "sounds/water-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.73,
      "hit": null,
      "loudness": -28.0,
@@ -2180,7 +2180,7 @@
     {
      "id": "water-2",
      "file": "sounds/water-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.54,
      "hit": null,
      "loudness": -28.0,
@@ -2196,7 +2196,7 @@
     {
      "id": "water-3",
      "file": "sounds/water-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 16.8,
      "hit": null,
      "loudness": -28.0,
@@ -2212,7 +2212,7 @@
     {
      "id": "water-4",
      "file": "sounds/water-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 16.5,
      "hit": null,
      "loudness": -28.0,
@@ -2228,7 +2228,7 @@
     {
      "id": "water-5",
      "file": "sounds/water-5.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.2,
      "hit": null,
      "loudness": -28.0,
@@ -2256,7 +2256,7 @@
     {
      "id": "water-wheel-1",
      "file": "sounds/water-wheel-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2284,7 +2284,7 @@
     {
      "id": "shore-1",
      "file": "sounds/shore-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2316,7 +2316,7 @@
     {
      "id": "shore-3",
      "file": "sounds/shore-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 16.0,
      "hit": null,
      "loudness": -28.0,
@@ -2332,7 +2332,7 @@
     {
      "id": "shore-4",
      "file": "sounds/shore-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2360,7 +2360,7 @@
     {
      "id": "rain-1",
      "file": "sounds/rain-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.99,
      "hit": null,
      "loudness": -33.7,
@@ -2376,7 +2376,7 @@
     {
      "id": "rain-2",
      "file": "sounds/rain-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 6.83,
      "hit": null,
      "loudness": -28.0,
@@ -2392,7 +2392,7 @@
     {
      "id": "rain-3",
      "file": "sounds/rain-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2420,7 +2420,7 @@
     {
      "id": "drips-1",
      "file": "sounds/drips-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 12.06,
      "hit": null,
      "loudness": -32.9,
@@ -2448,7 +2448,7 @@
     {
      "id": "fire-1",
      "file": "sounds/fire-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 3.05,
      "hit": null,
      "loudness": -28.0,
@@ -2464,7 +2464,7 @@
     {
      "id": "fire-2",
      "file": "sounds/fire-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2480,7 +2480,7 @@
     {
      "id": "fire-3",
      "file": "sounds/fire-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2508,7 +2508,7 @@
     {
      "id": "birds-1",
      "file": "sounds/birds-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 5.17,
      "hit": 2.915,
      "loudness": -20.0,
@@ -2524,7 +2524,7 @@
     {
      "id": "birds-2",
      "file": "sounds/birds-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 7.21,
      "hit": 2.335,
      "loudness": -20.0,
@@ -2540,7 +2540,7 @@
     {
      "id": "birds-3",
      "file": "sounds/birds-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 9.24,
      "hit": 6.334,
      "loudness": -20.0,
@@ -2556,7 +2556,7 @@
     {
      "id": "birds-4",
      "file": "sounds/birds-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.95,
      "hit": 7.266,
      "loudness": -20.0,
@@ -2584,7 +2584,7 @@
     {
      "id": "dove-1",
      "file": "sounds/dove-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.43,
      "hit": 1.728,
      "loudness": -20.0,
@@ -2600,7 +2600,7 @@
     {
      "id": "dove-2",
      "file": "sounds/dove-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.36,
      "hit": 1.665,
      "loudness": -20.0,
@@ -2628,7 +2628,7 @@
     {
      "id": "bee-1",
      "file": "sounds/bee-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.96,
      "hit": 2.217,
      "loudness": -20.0,
@@ -2656,7 +2656,7 @@
     {
      "id": "gulls-1",
      "file": "sounds/gulls-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.46,
      "hit": 0.304,
      "loudness": -20.0,
@@ -2672,7 +2672,7 @@
     {
      "id": "gulls-2",
      "file": "sounds/gulls-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.34,
      "hit": 0.914,
      "loudness": -20.0,
@@ -2700,7 +2700,7 @@
     {
      "id": "wind-1",
      "file": "sounds/wind-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -29.6,
@@ -2728,7 +2728,7 @@
     {
      "id": "night-1",
      "file": "sounds/night-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2744,7 +2744,7 @@
     {
      "id": "night-2",
      "file": "sounds/night-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2772,7 +2772,7 @@
     {
      "id": "sheep-1",
      "file": "sounds/sheep-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.84,
      "hit": 0.235,
      "loudness": -20.0,
@@ -2788,7 +2788,7 @@
     {
      "id": "sheep-2",
      "file": "sounds/sheep-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.8,
      "hit": 0.488,
      "loudness": -20.0,
@@ -2804,7 +2804,7 @@
     {
      "id": "sheep-3",
      "file": "sounds/sheep-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.43,
      "hit": 0.362,
      "loudness": -20.0,
@@ -2820,7 +2820,7 @@
     {
      "id": "sheep-4",
      "file": "sounds/sheep-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.9,
      "hit": 0.562,
      "loudness": -20.0,
@@ -2848,7 +2848,7 @@
     {
      "id": "goats-1",
      "file": "sounds/goats-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.58,
      "hit": 3.172,
      "loudness": -20.0,
@@ -2876,7 +2876,7 @@
     {
      "id": "flock-1",
      "file": "sounds/flock-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 20.0,
      "hit": null,
      "loudness": -28.0,
@@ -2904,7 +2904,7 @@
     {
      "id": "rooster-1",
      "file": "sounds/rooster-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.69,
      "hit": 0.218,
      "loudness": -20.0,
@@ -2920,7 +2920,7 @@
     {
      "id": "rooster-2",
      "file": "sounds/rooster-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 2.15,
      "hit": 0.414,
      "loudness": -20.0,
@@ -2948,7 +2948,7 @@
     {
      "id": "leaves-1",
      "file": "sounds/leaves-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 6.1,
      "hit": 1.909,
      "loudness": -20.4,
@@ -2964,7 +2964,7 @@
     {
      "id": "leaves-2",
      "file": "sounds/leaves-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 6.8,
      "hit": 2.718,
      "loudness": -20.6,
@@ -2992,7 +2992,7 @@
     {
      "id": "twig-1",
      "file": "sounds/twig-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.43,
      "hit": 0.116,
      "loudness": -20.0,
@@ -3008,7 +3008,7 @@
     {
      "id": "twig-2",
      "file": "sounds/twig-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.38,
      "hit": 0.073,
      "loudness": -20.0,
@@ -3024,7 +3024,7 @@
     {
      "id": "twig-3",
      "file": "sounds/twig-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.37,
      "hit": 0.089,
      "loudness": -20.0,
@@ -3052,7 +3052,7 @@
     {
      "id": "sail-1",
      "file": "sounds/sail-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 18.21,
      "hit": null,
      "loudness": -29.8,
@@ -3080,7 +3080,7 @@
     {
      "id": "bell-1",
      "file": "sounds/bell-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 5.0,
      "hit": 0.01,
      "loudness": -20.0,
@@ -3096,7 +3096,7 @@
     {
      "id": "bell-2",
      "file": "sounds/bell-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.4,
      "hit": 0.013,
      "loudness": -20.0,
@@ -3112,7 +3112,7 @@
     {
      "id": "bell-3",
      "file": "sounds/bell-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 7.3,
      "hit": 0.536,
      "loudness": -20.0,
@@ -3140,7 +3140,7 @@
     {
      "id": "great-bell-1",
      "file": "sounds/great-bell-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.94,
      "hit": 3.989,
      "loudness": -20.0,
@@ -3168,7 +3168,7 @@
     {
      "id": "church-bells-1",
      "file": "sounds/church-bells-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 8.88,
      "hit": 5.385,
      "loudness": -20.0,
@@ -3196,7 +3196,7 @@
     {
      "id": "whoosh-1",
      "file": "sounds/whoosh-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 4.0,
      "hit": 3.585,
      "loudness": -20.0,
@@ -3212,7 +3212,7 @@
     {
      "id": "whoosh-2",
      "file": "sounds/whoosh-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.37,
      "hit": 0.102,
      "loudness": -20.0,
@@ -3228,7 +3228,7 @@
     {
      "id": "whoosh-3",
      "file": "sounds/whoosh-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.43,
      "hit": 0.099,
      "loudness": -20.0,
@@ -3244,7 +3244,7 @@
     {
      "id": "whoosh-4",
      "file": "sounds/whoosh-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.51,
      "hit": 0.041,
      "loudness": -20.0,
@@ -3260,7 +3260,7 @@
     {
      "id": "whoosh-5",
      "file": "sounds/whoosh-5.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.94,
      "hit": 0.707,
      "loudness": -20.0,
@@ -3276,7 +3276,7 @@
     {
      "id": "whoosh-6",
      "file": "sounds/whoosh-6.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.1,
      "hit": 0.336,
      "loudness": -20.0,
@@ -3304,7 +3304,7 @@
     {
      "id": "thud-1",
      "file": "sounds/thud-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.36,
      "hit": 0.06,
      "loudness": -20.0,
@@ -3320,7 +3320,7 @@
     {
      "id": "thud-2",
      "file": "sounds/thud-2.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.97,
      "hit": 0.032,
      "loudness": -20.0,
@@ -3336,7 +3336,7 @@
     {
      "id": "thud-3",
      "file": "sounds/thud-3.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 1.15,
      "hit": 0.031,
      "loudness": -20.0,
@@ -3352,7 +3352,7 @@
     {
      "id": "thud-4",
      "file": "sounds/thud-4.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.4,
      "hit": 0.056,
      "loudness": -20.0,
@@ -3380,7 +3380,7 @@
     {
      "id": "tick-1",
      "file": "sounds/tick-1.mp3",
-     "status": "waiting",
+     "status": "yes",
      "seconds": 0.32,
      "hit": 0.039,
      "loudness": -22.9,

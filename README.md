@@ -10,7 +10,7 @@
 
 - **What you may do:** 136 sounds are CC0 or in the public domain, so use them anywhere without credit. 24 are CC BY 4.0 and need one credit line. [CREDITS.md](CREDITS.md) lists them all and has that line. The code and texts are under the [MIT License](LICENSE).
 - **What isn't here:** sirens, alarms, explosions, gunfire and thunder. Many people who see these videos live with air raids.
-- **Who made it:** AI (Claude) chose, trimmed and measured the sounds for the videos of Edison Wu in Odesa, Ukraine. In `shelf.json`, `status` shows which ones a person has listened to: `yes`, `no` or `waiting`.
+- **Who made it:** AI (Claude) chose, trimmed and measured the sounds for the videos of Edison Wu in Odesa, Ukraine. He approved the collection as a whole, not sound by sound. In `shelf.json`, `status` shows what the picker gives out: `yes` (in use), `no` (taken off) or `waiting` (a computer check found a weak match, so a person should listen first).
 
 ### For scripts
 
@@ -21,7 +21,7 @@ python3 tools/shelf.py list
 python3 tools/shelf.py pick page-turn:3 thud --series topic-film
 ```
 
-`pick` returns the files as JSON. Each day a series starts with the next take, so its videos on two days in a row don't open with the same sound. `hit` is the second at which the sound is loudest: put that on the cut. Only sounds with the status `yes` are given out; `--waiting` adds the ones nobody has listened to yet. Sounds that need a credit line come only with `--credit`.
+`pick` returns the files as JSON. Each day a series starts with the next take, so its videos on two days in a row don't open with the same sound. `hit` is the second at which the sound is loudest: put that on the cut. Only sounds with the status `yes` are given out; `--waiting` adds the ones that still wait for a listener. Sounds that need a credit line come only with `--credit`.
 
 One-time sounds are levelled to about −20 LUFS (their loudest tenth of a second) and loops to about −28 LUFS. A few very short or sharp ones stay lower, so that no peak goes above −3 dBFS. Set the level in your own mix.
 
@@ -35,6 +35,6 @@ To change the shelf, edit `shelf.json`, then run `python3 tools/credits.py` and 
 
 - **Що можна робити:** 136 звуків мають ліцензію CC0 або є суспільним надбанням, тож їх можна використовувати будь-де без згадки автора. Ще 24 мають ліцензію CC BY 4.0, і для них в описі відео потрібен рядок з автором, джерелом, ліцензією та змінами. Готовий рядок і весь список є в [CREDITS.md](CREDITS.md). Код і тексти мають [ліцензію MIT](LICENSE).
 - **Чого тут немає:** сирен, тривог, вибухів, пострілів і грому. Багато глядачів живуть під повітряними тривогами.
-- **Хто це зробив:** штучний інтелект (Claude) вибрав, обрізав і виміряв ці звуки для відео Едісона Ву з Одеси. У файлі `shelf.json` поле `status` показує, чи звук уже послухала людина: `yes` (підходить), `no` (не підходить) або `waiting` (ще ні).
+- **Хто це зробив:** штучний інтелект (Claude) вибрав, обрізав і виміряв ці звуки для відео Едісона Ву з Одеси. Він схвалив збірку загалом, а не кожен звук окремо. У файлі `shelf.json` поле `status` показує, які звуки видає скрипт: `yes` (у користуванні), `no` (вилучено) або `waiting` (комп’ютерна перевірка не впевнена, тож спершу має послухати людина).
 
 More free pages · Інші безкоштовні сторінки: [eku279.github.io](https://eku279.github.io/)

@@ -8,7 +8,7 @@
 "page-turn:3" asks for three takes. Each day a series starts with the next take, so its videos on two days in a row
 don't open with the same sound (as long as there are two takes or more). Keep the name of a series the same.
 The same day and series always give the same answer.
-Only sounds with the status "yes" are given. --waiting also gives sounds nobody has listened to yet.
+Only sounds with the status "yes" are given. --waiting also gives sounds that still wait for a listener.
 The answer is JSON: the file, its length, "hit" (the second at which the sound is loudest: put that on the cut)
 and, where one is needed, the credit line for the description."""
 import argparse, datetime, json, pathlib, sys, zlib
@@ -38,7 +38,7 @@ def pick(shelf, wishes, series='', day=None, credit=False, waiting=False):
         if not takes:
             all_ = groups[name]['takes']
             why = 'needs a credit line: add --credit' if any(usable(t, True, waiting) for t in all_) else \
-                  'not listened to yet' if any(t['status'] == 'waiting' for t in all_) else 'taken off the shelf'
+                  'still waits for a listener' if any(t['status'] == 'waiting' for t in all_) else 'taken off the shelf'
             missing.append({'sound': name, 'why': why})
             continue
         start = day.toordinal() + zlib.crc32(f'{series}/{name}'.encode())
