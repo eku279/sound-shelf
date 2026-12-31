@@ -15,6 +15,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Onest,system-u
 button,input{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,p{margin:0}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .w{max-width:1240px;margin:auto;padding-inline:16px}[hidden]{display:none!important}
+html{scroll-padding:76px 0 200px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -43,10 +44,10 @@ header p{margin-top:10px;max-width:58ch}
 #tabs button{flex:none;height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:none;font-weight:500}
 #tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 </style>
-<div id="find" class="w"><input id="q" type="search" autocomplete="off"></div>
+<div id="find" class="w"><input id="q" type="search" aria-label="Search" autocomplete="off"></div>
 <nav id="tabs"><div class="w"></div></nav>
 <style>
-main{padding-bottom:190px}
+main{padding-bottom:230px}
 h2{font:700 clamp(22px,5vw,30px)/1.1 Unbounded,Onest,sans-serif;margin:34px 0 6px}
 .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 24px;padding-block:14px;border-top:1px solid var(--line);align-items:center}
 .g h3{font-size:18px;line-height:1.25}.g p{color:var(--soft);font-size:15px}
@@ -61,7 +62,7 @@ h2{font:700 clamp(22px,5vw,30px)/1.1 Unbounded,Onest,sans-serif;margin:34px 0 6p
 #none{padding:40px 0;color:var(--soft)}
 footer{border-top:1px solid var(--line);padding-block:22px;color:var(--soft);font-size:15px}footer p+p{margin-top:8px}footer a{color:inherit}#attr{overflow-wrap:anywhere}
 </style>
-<main class="w"><div id="list"></div><p id="none" hidden></p>
+<main class="w"><div id="list"></div><p id="none" role="status" hidden></p>
 <footer><p data-t="lic"></p><p id="attr"></p><p data-t="made"></p></footer></main>
 <style>
 #bar{position:fixed;inset:auto 0 0;z-index:3;background:var(--ink);color:var(--bg);padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px))}
@@ -70,6 +71,8 @@ footer{border-top:1px solid var(--line);padding-block:22px;color:var(--soft);fon
 #now strong{font-size:17px}#now span{font-size:14px;opacity:.85;text-align:end}
 #btns{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px}
 #btns button{min-height:50px;border:2px solid currentColor;border-radius:8px;background:none;font-weight:600;line-height:1.15;padding:4px 6px}
+#bar :focus-visible{outline-color:var(--band)}
+@media(max-width:480px){#btns.four{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}#btns.four button{min-height:46px}}
 #btns .go{background:var(--bg);color:var(--ink);border-color:var(--bg)}
 #btns [aria-pressed=true]{background:var(--band);color:var(--onband);border-color:var(--band)}
 #msg{font-size:14px}
@@ -78,10 +81,10 @@ footer{border-top:1px solid var(--line);padding-block:22px;color:var(--soft);fon
 <section id="bar" aria-label="Player"><div class="w"><div id="now"><strong></strong><span></span></div><div id="btns"></div><p id="msg" role="status" hidden></p></div></section>
 <script>
 {
-const T={en:{home:'All projects',title:'Sound shelf',intro:'Free sounds for Bible videos. Tap a waveform to hear it.',done:'That was the last one. Every sound has your answer.',q:'Search: water, door, Jonah…',all:'All',play:'Play',stop:'Stop',next:'Next',start:'Start listening',keep:'Keep',drop:'Drop',none:'No sound found. Try another word.',loop:'loop',take:'take',
+const T={en:{player:'Player',load:'The list of sounds didn’t load. Reload the page.',dbfail:'Your earlier choices didn’t load. Reload the page.',home:'All projects',title:'Sound shelf',intro:'Free sounds for Bible videos. Tap a waveform to hear it.',done:'That was the last one here. All of these have an answer.',q:'Search: water, door, Jonah…',all:'All',play:'Play',stop:'Stop',next:'Next',start:'Start listening',keep:'Keep',drop:'Drop',none:'No sound found. Try another word.',loop:'loop',take:'take',
  credit:'needs a credit line',prog:(a,b,c)=>`${a} of ${b} decided, ${c} dropped`,count:(a,b)=>`${b} sounds of ${a} kinds, about 1 to 20 seconds each`,fail:'This sound didn’t load. Tap it again.',save:'Your choice wasn’t saved. Check the internet and tap again.',
  lic:'Most sounds are CC0: use them anywhere, no credit needed. The ones marked “needs a credit line” are CC BY 4.0: put this line in the description:',made:'Chosen, trimmed and measured by AI (Claude) for Edison Wu’s videos. The exact source of each sound is in CREDITS.md.'},
-uk:{home:'Усі проєкти',title:'Полиця звуків',intro:'Безкоштовні звуки для біблійних відео. Торкнися хвилі, щоб послухати.',done:'Це був останній. Ти відповів про кожен звук.',q:'Пошук: вода, двері, Йона…',all:'Усі',play:'Слухати',stop:'Стоп',next:'Далі',start:'Почати слухати',keep:'Лишити',drop:'Прибрати',none:'Нічого не знайдено. Спробуй інше слово.',loop:'повтор',take:'варіант',
+uk:{player:'Програвач',load:'Список звуків не завантажився. Онови сторінку.',dbfail:'Попередні відповіді не завантажилися. Онови сторінку.',home:'Усі проєкти',title:'Полиця звуків',intro:'Безкоштовні звуки для біблійних відео. Торкнися хвилі, щоб послухати.',done:'Це був останній звук тут. Рішення є щодо кожного.',q:'Пошук: вода, двері, Йона…',all:'Усі',play:'Слухати',stop:'Стоп',next:'Далі',start:'Почати слухати',keep:'Лишити',drop:'Прибрати',none:'Нічого не знайдено. Спробуй інше слово.',loop:'повтор',take:'варіант',
  credit:'треба вказати автора',prog:(a,b,c)=>`Вирішено: ${a} з ${b}, прибрано: ${c}`,count:(a,b)=>`Звуків: ${b}, видів: ${a}. Кожен триває до 20 секунд`,fail:'Звук не завантажився. Торкнися ще раз.',save:'Вибір не збережено. Перевір інтернет і торкнися ще раз.',
  lic:'Більшість звуків мають ліцензію CC0: їх можна використовувати будь-де, автора вказувати не треба. Звуки з позначкою «треба вказати автора» мають ліцензію CC BY 4.0: додай в опис відео цей рядок:',made:'Звуки вибрав, обрізав і виміряв штучний інтелект (Claude) для відео Едісона Ву. Точне джерело кожного звуку є у файлі CREDITS.md.'}};
 const $=s=>document.querySelector(s),el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e},NS='http://www.w3.org/2000/svg';
@@ -90,20 +93,21 @@ let L=store.get('site-lang')==='uk'?'uk':'en',S,all=[],cur=-1,sec='',marks={},db
 const A=new Audio();A.preload='auto';
 const wave=w=>{const s=document.createElementNS(NS,'svg'),p=document.createElementNS(NS,'path');s.setAttribute('viewBox','0 0 36 36');s.setAttribute('preserveAspectRatio','none');s.setAttribute('aria-hidden','true');
  p.setAttribute('d',[...w].map((c,i)=>{const h=Math.max(.6,parseInt(c,36)/2);return `M${i+.5} ${18-h}V${18+h}`}).join(''));s.append(p);return s};
+const ok=g=>{const q=$('#q').value.trim().toLowerCase();return(!sec||sec===g.section)&&(!q||[g.en,g.uk,g.when,g.when_uk,g.id].join(' ').toLowerCase().includes(q))};
 const sum=t=>({yes:'yes',no:'no'})[marks[t.id]]||(t.status==='waiting'?'':t.status);
 const time=t=>L==='uk'?(t.seconds<1?t.seconds.toFixed(1).replace('.',','):Math.round(t.seconds))+' с':(t.seconds<1?t.seconds.toFixed(1):Math.round(t.seconds))+' s';
 function rows(){
- const q=$('#q').value.trim().toLowerCase(),box=$('#list');box.replaceChildren();let n=0;
- for(const s of S.sections){if(sec&&sec!==s.id)continue;
-  const gs=S.groups.filter(g=>g.section===s.id&&(!q||[g.en,g.uk,g.when,g.when_uk,g.id].join(' ').toLowerCase().includes(q)));if(!gs.length)continue;
+ if(!S)return;const box=$('#list');box.replaceChildren();let n=0;
+ for(const s of S.sections){
+  const gs=S.groups.filter(g=>g.section===s.id&&ok(g));if(!gs.length)continue;
   box.append(el('h2',{textContent:s[L]}));
   for(const g of gs){n++;const pads=el('div',{className:'pads'});
-   g.takes.forEach((t,i)=>{const b=el('button',{type:'button',className:'pad'},wave(t.wave),el('b'),el('i',{textContent:time(t)}));b.dataset.id=t.id;
+   g.takes.forEach((t,i)=>{const b=el('button',{type:'button',className:'pad'},wave(t.wave),el('b'),el('i',{textContent:(t.credit&&!g.takes.every(y=>y.credit)?'CC BY, ':'')+time(t)}));b.dataset.id=t.id;
     b.onclick=()=>{const k=all.findIndex(x=>x.t===t);k===cur&&playing?stop():play(k)};pads.append(b)});
-   box.append(el('div',{className:'g'},el('div',{},el('h3',{textContent:g[L]}),el('p',{textContent:(L==='uk'?g.when_uk:g.when)+(g.takes.every(t=>t.credit)?` (${T[L].credit})`:'')})),pads))}}
+   box.append(el('div',{className:'g'},el('div',{},el('h3',{textContent:g[L]}),el('p',{textContent:(L==='uk'?g.when_uk:g.when)+(g.takes.length&&g.takes.every(t=>t.credit)?` (${T[L].credit})`:'')})),pads))}}
  $('#none').hidden=n>0;paint()}
 function paint(){
- for(const b of document.querySelectorAll('.pad')){const x=all.find(y=>y.t.id===b.dataset.id),m=sum(x.t);b.classList.toggle('on',all[cur]===x);b.classList.toggle('no',m==='no');
+ for(const b of document.querySelectorAll('.pad')){const x=all.find(y=>y.t.id===b.dataset.id),m=sum(x.t);b.classList.toggle('on',all[cur]===x);b.setAttribute('aria-pressed',all[cur]===x&&playing);b.classList.toggle('no',m==='no');
   b.children[1].textContent=m==='yes'?'✓':m==='no'?'✕':'';b.children[1].hidden=!m;
   b.setAttribute('aria-label',`${x.g[L]}, ${T[L].take} ${x.n}${m==='yes'?', '+T[L].keep:m==='no'?', '+T[L].drop:''}`)}
  const c=all[cur],t=T[L],B=$('#btns');$('#now strong').textContent=c?`${c.g[L]} ${c.g.takes.length>1?c.n:''}`:t.title;
@@ -113,29 +117,32 @@ function paint(){
  mk('bp',!c?t.start:playing?t.stop:t.play,()=>!c?play(Math.max(0,after())):playing?stop():play(cur),{go:!c});
  mk('bk',t.keep,()=>mark('yes'),{p:m==='yes',hide:!c||!db});mk('bd',t.drop,()=>mark('no'),{p:m==='no',hide:!c||!db});
  mk('bn',t.next,()=>play(after()),{go:true,hide:!c});
- const d=all.filter(x=>sum(x.t)).length,k=all.filter(x=>sum(x.t)==='no').length;$('#prog').textContent=db?t.prog(d,all.length,k):t.count(S.groups.length,all.length)}
+ const d=all.filter(x=>sum(x.t)).length,k=all.filter(x=>sum(x.t)==='no').length;B.className=c&&db?'four':'';const pt=db?t.prog(d,all.length,k):t.count(S.groups.length,all.length);if($('#prog').textContent!==pt)$('#prog').textContent=pt}
 /* with choices switched on, Next goes to the next sound without an answer; otherwise simply to the next one */
-const after=()=>{for(let i=1;i<=all.length;i++){const k=(cur+i)%all.length;if(!db||!sum(all[k].t))return k}return db&&cur<0?0:(cur+1)%all.length};
+/* both stay inside the chosen category and search */
+const after=()=>{const n=all.length,see=all.some(x=>ok(x.g))?x=>ok(x.g):()=>true;let first=-1;for(let i=1;i<=n;i++){const k=(cur+i+n)%n;if(!see(all[k]))continue;if(first<0)first=k;if(!db||!sum(all[k].t))return k}return first};
+const finished=()=>{const v=all.filter(x=>ok(x.g));return(v.length?v:all).every(x=>sum(x.t))};
 const say=m=>{$('#msg').textContent=m||'';$('#msg').hidden=!m};
 function stop(){want++;A.pause();playing=false;paint()}
 function play(i){const c=all[i],me=++want;cur=i;say('');A.src=c.t.file;A.loop=false;playing=true;paint();
  document.querySelector(`.pad[data-id="${c.t.id}"]`)?.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
  A.play().catch(()=>{if(me!==want)return;playing=false;paint();say(T[L].fail)})}
 A.onended=()=>{playing=false;paint()};
-async function mark(v){const x=all[cur];if(!x||!db)return;const id=x.t.id,old=marks[id];marks[id]=v;all.every(y=>sum(y.t))?(stop(),say(T[L].done)):play(after());
+async function mark(v){const x=all[cur];if(!x||!db)return;const id=x.t.id,old=marks[id];marks[id]=v;finished()?(stop(),say(T[L].done)):play(after());
  try{await db.doc('marks/'+id).set({v,at:new Date().toISOString()})}catch{if(old)marks[id]=old;else delete marks[id];paint();say(T[L].save)}}
-function words(){document.documentElement.lang=L;document.title=T[L].title;for(const e of document.querySelectorAll('[data-t]'))e.textContent=T[L][e.dataset.t];
- const b=$('#lang');b.textContent=L==='uk'?'English':'Українська';b.lang=L==='uk'?'en':'uk';$('#q').placeholder=T[L].q;$('#q').setAttribute('aria-label',T[L].q);$('#none').textContent=T[L].none;$('#attr').textContent=S.attribution;
- $('#tabs .w').replaceChildren(...[{id:'',en:T.en.all,uk:T.uk.all},...S.sections].map(s=>{const b=el('button',{type:'button',textContent:s[L]});b.setAttribute('aria-pressed',sec===s.id);b.onclick=()=>{sec=s.id;words();$('#tabs').scrollIntoView()};return b}))
+function words(){$('#bar').setAttribute('aria-label',T[L].player);document.documentElement.lang=L;document.title=T[L].title;for(const e of document.querySelectorAll('[data-t]'))e.textContent=T[L][e.dataset.t];
+ const b=$('#lang');b.textContent=L==='uk'?'English':'Українська';b.lang=L==='uk'?'en':'uk';$('#q').placeholder=T[L].q;$('#q').setAttribute('aria-label',T[L].q);if(!S)return;$('#none').textContent=T[L].none;$('#attr').textContent=S.attribution;
+ $('#tabs .w').replaceChildren(...[{id:'',en:T.en.all,uk:T.uk.all},...S.sections].map(s=>{const b=el('button',{type:'button',textContent:s[L]});b.setAttribute('aria-pressed',sec===s.id);b.onclick=()=>{sec=s.id;for(const y of b.parentNode.children)y.setAttribute('aria-pressed',y===b);rows();$('#tabs').scrollIntoView()};return b}))
  rows()}
 $('#lang').onclick=()=>{L=L==='uk'?'en':'uk';store.set('site-lang',L);words()};
 $('#q').oninput=rows;
+words();
 fetch('shelf.json').then(r=>r.json()).then(d=>{S=d;for(const s of S.sections)for(const g of S.groups)if(g.section===s.id)g.takes.forEach((t,i)=>all.push({g,t,n:i+1}));
  const big=all.map(x=>x.t.wave[0]+x.t.wave[6]+x.t.wave[14]+x.t.wave[24]).join(''),R=$('#row');R.setAttribute('viewBox',`0 0 ${big.length} 36`);
  const p=document.createElementNS(NS,'path');p.setAttribute('d',[...big].map((c,i)=>`M${i+.5} 36V${36-Math.max(1,parseInt(c,36))}`).join(''));p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width','.55');R.append(p);
  words();
- window.claude?.use?.('db').then(async x=>{if(!x)return;const s=await x.collection('marks').get();s.docs.forEach(k=>{marks[k.id]=k.data().v});db=x;paint()}).catch(()=>say(T[L].save));
-}).catch(()=>{$('#none').hidden=false;$('#none').textContent=T[L].fail});
+ window.claude?.use?.('db').then(async x=>{if(!x)return;const s=await x.collection('marks').get();s.docs.forEach(k=>{marks[k.id]=k.data().v});db=x;paint()}).catch(()=>say(T[L].dbfail));
+}).catch(()=>{$('#none').hidden=false;$('#none').textContent=T[L].load});
 }
 </script>
 </body>

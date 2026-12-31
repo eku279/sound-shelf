@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-31",
- "attribution": "\"Oculus Audio Pack 01\" by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/), licensed under CC BY 4.0. Edited: trimmed, levelled and converted to mono MP3.",
+ "attribution": "\"Oculus Audio Pack 01\" by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Files renamed to the UCS naming convention; OGG previews transcoded from the original WAVs. For this shelf: trimmed, levelled and converted to mono MP3.",
  "sections": [
   {
    "id": "paper",
@@ -163,7 +163,7 @@
   {
    "id": "book-open",
    "en": "Book opens",
-   "uk": "Книжка відкривається",
+   "uk": "Розгортають книжку",
    "section": "paper",
    "mood": "calm",
    "when": "The Bible or another book opens",
@@ -186,12 +186,12 @@
      "wave": "6668nigbfegijnzmkccdd874333322221110"
     }
    ],
-   "when_uk": "Відкривається Біблія чи інша книжка"
+   "when_uk": "Хтось розгортає Біблію чи іншу книжку"
   },
   {
    "id": "book-close",
    "en": "Book closes",
-   "uk": "Книжка закривається",
+   "uk": "Закривають книжку",
    "section": "paper",
    "mood": "firm",
    "when": "End of a section, a finished thought",
@@ -411,7 +411,7 @@
   {
    "id": "line-drawn",
    "en": "A line is drawn",
-   "uk": "Проведена лінія",
+   "uk": "Малюють лінію",
    "section": "paper",
    "mood": "calm",
    "when": "Underline, circle, route on a map",
@@ -674,7 +674,7 @@
   },
   {
    "id": "knock",
-   "en": "Knock on wood",
+   "en": "Knock on a door",
    "uk": "Стукіт у двері",
    "section": "house",
    "mood": "firm",
@@ -1022,7 +1022,7 @@
      "wave": "335555rzxklgfdbbaa988776656545453421"
     }
    ],
-   "when_uk": "Будівництво ковчега, зрубане дерево"
+   "when_uk": "Будівництво ковчега, рубання дерева"
   },
   {
    "id": "saw",
@@ -1395,7 +1395,7 @@
   {
    "id": "oars",
    "en": "Oars in the water",
-   "uk": "Весла на воді",
+   "uk": "Весла у воді",
    "section": "road",
    "mood": "calm",
    "when": "A boat on the lake of Galilee",
@@ -1502,7 +1502,7 @@
    "uk": "Вода тече",
    "section": "water",
    "mood": "calm",
-   "when": "A stream, Psalm 1, Psalm 23",
+   "when": "A stream, the tree in Psalm 1",
    "kind": "loop",
    "takes": [
     {
@@ -1538,7 +1538,7 @@
      "wave": "ifixohagdpkzed9khlchhiebibkecfdpfgdf"
     }
    ],
-   "when_uk": "Потік, Псалом 1, Псалом 23"
+   "when_uk": "Потік, дерево з Псалма 1"
   },
   {
    "id": "shore",
@@ -1654,7 +1654,7 @@
      "wave": "07w6h322xc5372n43c2741ue642110zd6421"
     }
    ],
-   "when_uk": "Водозбір, печера, темниця"
+   "when_uk": "Стара криниця, печера, темниця"
   },
   {
    "id": "fire",
@@ -1893,7 +1893,7 @@
      "author": "Membeth",
      "source": "Bienenkorbglocke 1133 Hz, Wikimedia Commons",
      "url": "https://commons.wikimedia.org/wiki/File:Bienenkorbglocke.1133.Hz.ogg",
-     "original": "bell1.wav",
+     "original": "Bienenkorbglocke.1133.Hz.ogg",
      "match": 3.3,
      "wave": "zogciie8ddb6898667655665444444443332"
     },
@@ -1914,7 +1914,7 @@
      "wave": "xzsqnnjkiiighhiggfeecccbcbbbaa998764"
     }
    ],
-   "when_uk": "Добра новина, поворот. Раз на фільм"
+   "when_uk": "Добра новина, поворотний момент. Раз на фільм"
   },
   {
    "id": "whoosh",
@@ -2082,7 +2082,7 @@
      "wave": "wzhbcbacba9a777768665455544333233333"
     }
    ],
-   "when_uk": "Лягає щось важке, вирок"
+   "when_uk": "Падає щось важке, вирок"
   },
   {
    "id": "tick",

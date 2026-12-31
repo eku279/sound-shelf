@@ -1,5 +1,11 @@
-The sounds in sounds/ keep the license of their source: CC0 1.0 or CC BY 4.0.
-CREDITS.md and shelf.json say which one each sound has.
+The sounds in sounds/ keep the license of their source. CREDITS.md and shelf.json
+say which one each sound has:
+
+  CC0 1.0     https://creativecommons.org/publicdomain/zero/1.0/
+  CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+
+The changes made here (trimming, levelling, conversion) are given away under CC0 1.0,
+so they add no conditions of their own.
 
 The code and texts of this project are under the MIT License:
 

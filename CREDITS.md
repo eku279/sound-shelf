@@ -6,7 +6,7 @@ Every sound was trimmed, brought to an even loudness and saved as a mono MP3. Th
 
 If a video uses one of these, put this line in its description:
 
-> "Oculus Audio Pack 01" by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/), licensed under CC BY 4.0. Edited: trimmed, levelled and converted to mono MP3.
+> "Oculus Audio Pack 01" by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Files renamed to the UCS naming convention; OGG previews transcoded from the original WAVs. For this shelf: trimmed, levelled and converted to mono MP3.
 
 | Sound | Original file |
 |---|---|
@@ -102,7 +102,7 @@ Thank you to the people who gave these away.
 | rain-2 | loop_rain.ogg | pack in the CC0 collection by lavender.pet | [40-cc0-water-splash-slime-sfx](https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds) |
 | drips-1 | water_drops.ogg | garsipal | [A few ambient sounds under CC0](https://github.com/orgs/redeclipse/discussions/1347) |
 | fire-1 | fire_loop.ogg | garsipal | [A few ambient sounds under CC0](https://github.com/orgs/redeclipse/discussions/1347) |
-| bell-1 | bell1.wav | Membeth | [Bienenkorbglocke 1133 Hz, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bienenkorbglocke.1133.Hz.ogg) |
+| bell-1 | Bienenkorbglocke.1133.Hz.ogg | Membeth | [Bienenkorbglocke 1133 Hz, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bienenkorbglocke.1133.Hz.ogg) |
 | bell-2 | bell_02.ogg | pack in the CC0 collection by lavender.pet | [100-CC0-SFX](https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds) |
 | whoosh-1 | fs-264777-swoosh.ogg | Shinplaster | [Freesound, through Barty-Bart/motion-graphics](https://freesound.org/people/Shinplaster/sounds/264777/) |
 | whoosh-2 | fs830856.ogg | MeanRaccoon | [Freesound, through Barty-Bart/motion-graphics](https://freesound.org/people/MeanRaccoon/sounds/830856/) |
