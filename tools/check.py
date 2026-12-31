@@ -6,7 +6,7 @@ HERE = pathlib.Path(__file__).resolve().parent.parent
 SOUNDS = (HERE / 'sounds').resolve()
 shelf = json.loads((HERE / 'shelf.json').read_text(encoding='utf-8'))
 credits = (HERE / 'CREDITS.md').read_text(encoding='utf-8')
-by, cc0 = credits.split('## Sounds that need no credit')
+by, free = credits.split('## Sounds that need no credit')
 rows = lambda part: re.findall(r'^\| ([a-z-]+-\d+) \|', part, re.M)
 number = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
 bad, ids, files, seen = [], {}, set(), set()
@@ -29,15 +29,15 @@ for g in shelf['groups']:
         files.add(f)
         if f.parent != SOUNDS or not f.is_file() or f.stat().st_size < 500: bad.append(f'{i}: no sound file in sounds/')
         if t['status'] not in ('yes', 'no', 'waiting'): bad.append(f'{i}: status')
-        if t['licence'] not in ('CC0 1.0', 'CC BY 4.0') or t['credit'] != (t['licence'] == 'CC BY 4.0'): bad.append(f'{i}: licence')
+        if t['licence'] not in ('CC0 1.0', 'Public domain', 'CC BY 4.0') or t['credit'] != (t['licence'] == 'CC BY 4.0'): bad.append(f'{i}: licence')
         if not t['url'].startswith('https://'): bad.append(f'{i}: source')
         if not re.fullmatch('[0-9a-z]{36}', t['wave']): bad.append(f'{i}: wave')
         if not number(sec) or not 0 < sec <= (10 if g['kind'] == 'shot' else 20): bad.append(f'{i}: length')
         elif g['kind'] == 'loop' and hit is not None or g['kind'] == 'shot' and not (number(hit) and 0 <= hit <= sec): bad.append(f'{i}: hit')
 for f in SOUNDS.iterdir():
     if f.resolve() not in files: bad.append(f'{f.name}: not in shelf.json')
-for part, licence in ((by, 'CC BY 4.0'), (cc0, 'CC0 1.0')):
-    if sorted(rows(part)) != sorted(i for i, l in ids.items() if l == licence): bad.append(f'CREDITS.md: the list of {licence} sounds differs from shelf.json')
+for part, credit in ((by, True), (free, False)):
+    if sorted(rows(part)) != sorted(i for i, l in ids.items() if (l == 'CC BY 4.0') == credit): bad.append('CREDITS.md differs from shelf.json: run tools/credits.py')
 if 'CC BY 4.0' in ids.values() and (not shelf.get('attribution') or shelf['attribution'] not in by): bad.append('the credit line is missing or differs in CREDITS.md')
 print('\n'.join(bad) or f"All good: {len(ids)} sounds of {len(shelf['groups'])} kinds.")
 sys.exit(bool(bad))

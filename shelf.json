@@ -156,6 +156,38 @@
      "original": "Riffle Pages 1.wav",
      "match": 3.3,
      "wave": "abfg945ei959c4d9eea8icdsel6fccl9zla8"
+    },
+    {
+     "id": "pages-3",
+     "file": "sounds/pages-3.mp3",
+     "status": "waiting",
+     "seconds": 3.92,
+     "hit": 3.494,
+     "loudness": -21.3,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "ezwa",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Looking_up_a_word_in_the_dictionary.ogg",
+     "original": "Looking up a word in the dictionary.ogg",
+     "match": 4.8,
+     "wave": "b8bb999f9a9bdehb89a8bae889b8aadizhc6"
+    },
+    {
+     "id": "pages-4",
+     "file": "sounds/pages-4.mp3",
+     "status": "waiting",
+     "seconds": 5.55,
+     "hit": 1.934,
+     "loudness": -24.5,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "cori",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Old_book.ogg",
+     "original": "Old book.ogg",
+     "match": 5.5,
+     "wave": "533d86667za9sfh5443433da5cfhhp856643"
     }
    ],
    "when_uk": "Пошук у книжці, перехід між кількома книжками"
@@ -231,6 +263,50 @@
     }
    ],
    "when_uk": "Кінець розділу, завершена думка"
+  },
+  {
+   "id": "book-down",
+   "en": "Book dropped",
+   "uk": "Книжка падає",
+   "section": "paper",
+   "mood": "firm",
+   "when": "A hard question, a decision",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "book-down-1",
+     "file": "sounds/book-down-1.mp3",
+     "status": "waiting",
+     "seconds": 0.61,
+     "hit": 0.184,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stilgar",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Hardcover_books_dropped.ogg",
+     "original": "Hardcover books dropped.ogg",
+     "match": 2.3,
+     "wave": "112112111ayzudb776a75532232222222111"
+    },
+    {
+     "id": "book-down-2",
+     "file": "sounds/book-down-2.mp3",
+     "status": "waiting",
+     "seconds": 0.7,
+     "hit": 0.123,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stilgar",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Hardcover_books_dropped.ogg",
+     "original": "Hardcover books dropped.ogg",
+     "match": 2.3,
+     "wave": "12222jzwqi8a643322222222266335473331"
+    }
+   ],
+   "when_uk": "Складне запитання, рішення"
   },
   {
    "id": "paper-slide",
@@ -624,9 +700,85 @@
      "original": "creak2.ogg",
      "match": 2.5,
      "wave": "bmpplfb64355337koihb7776fwzqja977442"
+    },
+    {
+     "id": "creak-3",
+     "file": "sounds/creak-3.mp3",
+     "status": "waiting",
+     "seconds": 2.65,
+     "hit": 0.962,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "MKFI",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Squeaky_door_hinge.ogg",
+     "original": "Squeaky door hinge.ogg",
+     "match": 4.3,
+     "wave": "thtsppomppqrpzj63236gijjkgkb422gb321"
+    },
+    {
+     "id": "creak-4",
+     "file": "sounds/creak-4.mp3",
+     "status": "waiting",
+     "seconds": 1.41,
+     "hit": 1.07,
+     "loudness": -24.9,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Creaky_wooden_casket.ogg",
+     "original": "Creaky wooden casket.ogg",
+     "match": 4.6,
+     "wave": "2z9dffffgfddmemnmmm9k7p5s94v843wi521"
     }
    ],
    "when_uk": "Нічна сцена, корабель, старий дім"
+  },
+  {
+   "id": "gate",
+   "en": "Iron gate",
+   "uk": "Залізна брама",
+   "section": "house",
+   "mood": "uneasy",
+   "when": "A city gate, a prison, a garden",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "gate-1",
+     "file": "sounds/gate-1.mp3",
+     "status": "waiting",
+     "seconds": 3.36,
+     "hit": 0.163,
+     "loudness": -20.0,
+     "licence": "CC0 1.0",
+     "credit": false,
+     "author": "Benoît Prieur",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Son_de_l%27ouverture_et_fermeture_du_portail_du_cimeti%C3%A8re_du_Mas_Rillier.ogg",
+     "original": "Son de l'ouverture et fermeture du portail du cimetière du Mas Rillier.ogg",
+     "match": 5.7,
+     "wave": "xwuvphdb99998cgjnoomnpligijijvqvuzqe"
+    },
+    {
+     "id": "gate-2",
+     "file": "sounds/gate-2.mp3",
+     "status": "waiting",
+     "seconds": 2.86,
+     "hit": 2.293,
+     "loudness": -20.0,
+     "licence": "CC0 1.0",
+     "credit": false,
+     "author": "Benoît Prieur",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Son_de_l%27ouverture_et_fermeture_du_portail_du_cimeti%C3%A8re_du_Mas_Rillier.ogg",
+     "original": "Son de l'ouverture et fermeture du portail du cimetière du Mas Rillier.ogg",
+     "match": 5.5,
+     "wave": "5465776866855a6a78789hjhfgmqzzurmjf8"
+    }
+   ],
+   "when_uk": "Міська брама, в’язниця, сад"
   },
   {
    "id": "latch",
@@ -668,6 +820,38 @@
      "original": "lock_01.ogg",
      "match": 2.6,
      "wave": "6465czh64432322211111111101002575100"
+    },
+    {
+     "id": "latch-3",
+     "file": "sounds/latch-3.mp3",
+     "status": "waiting",
+     "seconds": 0.9,
+     "hit": 0.097,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg",
+     "original": "Rusty metal door clasp.ogg",
+     "match": 4.3,
+     "wave": "35mzxkuxpljiknidecbbcbb7877555444321"
+    },
+    {
+     "id": "latch-4",
+     "file": "sounds/latch-4.mp3",
+     "status": "waiting",
+     "seconds": 1.28,
+     "hit": 0.212,
+     "loudness": -20.3,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg",
+     "original": "Rusty metal door clasp.ogg",
+     "match": 4.0,
+     "wave": "7eaedzpfcaohhcsc8a8eae98554344432110"
     }
    ],
    "when_uk": "В’язниця, замкнена брама, відкривається головна думка"
@@ -696,6 +880,38 @@
      "original": "DOORKnck_OfficeDoorKnock_OS_01.ogg",
      "match": 4.0,
      "wave": "vmebb655txhcd7865yrgcd9854zukde98543"
+    },
+    {
+     "id": "knock-2",
+     "file": "sounds/knock-2.mp3",
+     "status": "waiting",
+     "seconds": 1.28,
+     "hit": 0.751,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg",
+     "original": "Knocking on wood or door.ogg",
+     "match": 4.4,
+     "wave": "11111ecb76544ogd9765zwkca88654332221"
+    },
+    {
+     "id": "knock-3",
+     "file": "sounds/knock-3.mp3",
+     "status": "waiting",
+     "seconds": 1.12,
+     "hit": 0.378,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg",
+     "original": "Knocking on wood or door.ogg",
+     "match": 4.7,
+     "wave": "11111lgd8765zjfb88ushea8765433322221"
     }
    ],
    "when_uk": "Хтось стукає у двері"
@@ -761,6 +977,50 @@
    "when_uk": "Глечик, чаша, сцена за столом"
   },
   {
+   "id": "pour",
+   "en": "Pouring water or wine",
+   "uk": "Ллють воду чи вино",
+   "section": "house",
+   "mood": "calm",
+   "when": "Cana, a jar, washing feet",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "pour-1",
+     "file": "sounds/pour-1.mp3",
+     "status": "waiting",
+     "seconds": 7.07,
+     "hit": 3.558,
+     "loudness": -23.2,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "cori",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Pouring_wine.ogg",
+     "original": "Pouring wine.ogg",
+     "match": 4.7,
+     "wave": "4444444mqsozmnppojnmohikgkeghab87411"
+    },
+    {
+     "id": "pour-2",
+     "file": "sounds/pour-2.mp3",
+     "status": "waiting",
+     "seconds": 2.21,
+     "hit": 0.283,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Pouring_water_bottles.ogg",
+     "original": "Pouring water bottles.ogg",
+     "match": 4.1,
+     "wave": "445fvhihfiaz9k7gqpemdo9d8r9jwnxnbhd4"
+    }
+   ],
+   "when_uk": "Кана, глечик, омивання ніг"
+  },
+  {
    "id": "coins",
    "en": "Coins",
    "uk": "Монети",
@@ -816,6 +1076,38 @@
      "original": "item_coins_02.ogg",
      "match": 2.1,
      "wave": "zeakdb96caa8867dd643gf65e96596457431"
+    },
+    {
+     "id": "coins-4",
+     "file": "sounds/coins-4.mp3",
+     "status": "waiting",
+     "seconds": 1.95,
+     "hit": 0.757,
+     "loudness": -21.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "cori",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg",
+     "original": "Bag of coins.ogg",
+     "match": 5.0,
+     "wave": "29l37dzo5og47sq69rg57n54gl46k94hg211"
+    },
+    {
+     "id": "coins-5",
+     "file": "sounds/coins-5.mp3",
+     "status": "waiting",
+     "seconds": 2.65,
+     "hit": 0.067,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "ezwa",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Coins_dropped_on_wooden_floor.ogg",
+     "original": "Coins dropped on wooden floor.ogg",
+     "match": 4.9,
+     "wave": "zmupxoklhfccjaegqb9ga7i97a9hjiaed941"
     }
    ],
    "when_uk": "Тридцять срібняків, податки, загублена монета"
@@ -953,6 +1245,50 @@
    "when_uk": "Павло у в’язниці, неволя і визволення"
   },
   {
+   "id": "rope",
+   "en": "Cord or rope",
+   "uk": "Мотузка",
+   "section": "work",
+   "mood": "calm",
+   "when": "A tent, a ship, a bound man",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "rope-1",
+     "file": "sounds/rope-1.mp3",
+     "status": "waiting",
+     "seconds": 3.53,
+     "hit": 0.194,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Lace_cord_rope.ogg",
+     "original": "Lace cord rope.ogg",
+     "match": 2.5,
+     "wave": "jzsfbabhchulghla8c9999iwqpaa99a99885"
+    },
+    {
+     "id": "rope-2",
+     "file": "sounds/rope-2.mp3",
+     "status": "waiting",
+     "seconds": 3.5,
+     "hit": 2.44,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Lace_cord_rope.ogg",
+     "original": "Lace cord rope.ogg",
+     "match": 2.5,
+     "wave": "bhimdcd8euzga99bifagostlowikfhahotk6"
+    }
+   ],
+   "when_uk": "Намет, корабель, зв’язана людина"
+  },
+  {
    "id": "hammer",
    "en": "Hammer on metal",
    "uk": "Молот по металу",
@@ -995,6 +1331,50 @@
     }
    ],
    "when_uk": "Майстерня, відбудова муру"
+  },
+  {
+   "id": "carving",
+   "en": "Stone is worked",
+   "uk": "Обробляють камінь",
+   "section": "work",
+   "mood": "firm",
+   "when": "The tablets, a builder, a cut tomb",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "carving-1",
+     "file": "sounds/carving-1.mp3",
+     "status": "waiting",
+     "seconds": 8.65,
+     "hit": 3.715,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stilgar",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Grinding_and_tapping_ro.ogg",
+     "original": "Grinding and tapping ro.ogg",
+     "match": 1.8,
+     "wave": "v57522w3xzymwtxwmtwy32c6288t8a967291"
+    },
+    {
+     "id": "carving-2",
+     "file": "sounds/carving-2.mp3",
+     "status": "waiting",
+     "seconds": 5.24,
+     "hit": 0.575,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stilgar",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Grinding_and_tapping_ro.ogg",
+     "original": "Grinding and tapping ro.ogg",
+     "match": 2.2,
+     "wave": "532zvmh9a6aa8abec4e5862jb3ttk21zwyw4"
+    }
+   ],
+   "when_uk": "Скрижалі Закону, будівничий, висічена гробниця"
   },
   {
    "id": "chop",
@@ -1069,6 +1449,62 @@
    "when_uk": "Тесля за роботою"
   },
   {
+   "id": "grain",
+   "en": "Grain pours",
+   "uk": "Сиплеться зерно",
+   "section": "work",
+   "mood": "calm",
+   "when": "Joseph’s storehouses, Ruth, the harvest",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "grain-1",
+     "file": "sounds/grain-1.mp3",
+     "status": "waiting",
+     "seconds": 9.01,
+     "hit": 5.817,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Pouring_particles_like_grain.ogg",
+     "original": "Pouring particles like grain.ogg",
+     "match": 4.3,
+     "wave": "nouqlpwn655sqxrsvtqustqzsoqyvspmlga3"
+    }
+   ],
+   "when_uk": "Комори Йосипа, Рут, жнива"
+  },
+  {
+   "id": "mill",
+   "en": "Hand mill",
+   "uk": "Ручні жорна",
+   "section": "work",
+   "mood": "calm",
+   "when": "Daily bread, women at the mill",
+   "kind": "loop",
+   "takes": [
+    {
+     "id": "mill-1",
+     "file": "sounds/mill-1.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "hokuspokus",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Stone_age_mill.ogg",
+     "original": "Stone age mill.ogg",
+     "match": 2.8,
+     "wave": "uztoumqmtuupsrxnpjquqkpejkeedpqplsro"
+    }
+   ],
+   "when_uk": "Хліб щоденний, жінки біля жорен"
+  },
+  {
    "id": "stones",
    "en": "Stones",
    "uk": "Каміння",
@@ -1124,6 +1560,38 @@
      "original": "stones_02.ogg",
      "match": 3.8,
      "wave": "45acg9793zqbputjndfg5f4aa3100f1e2541"
+    },
+    {
+     "id": "stones-4",
+     "file": "sounds/stones-4.mp3",
+     "status": "waiting",
+     "seconds": 1.81,
+     "hit": 0.416,
+     "loudness": -21.2,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Assorted_gravel_rock_and_stones.ogg",
+     "original": "Assorted gravel rock and stones.ogg",
+     "match": 5.3,
+     "wave": "999dasc9qpea9ohzvmfnbilhahifckxhgio4"
+    },
+    {
+     "id": "stones-5",
+     "file": "sounds/stones-5.mp3",
+     "status": "waiting",
+     "seconds": 1.13,
+     "hit": 0.601,
+     "loudness": -21.8,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "earthcalling",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Small_pebbles_on_concrete.ogg",
+     "original": "Small pebbles on concrete.ogg",
+     "match": 3.5,
+     "wave": "6679678979ab8mjwwdvzwotennhfhcce7644"
     }
    ],
    "when_uk": "Жертовник, мур, криниця, відвалений камінь"
@@ -1180,6 +1648,22 @@
      "original": "impactPlank_medium_001.ogg",
      "match": 2.9,
      "wave": "rwzsdd978896554433221111221111334321"
+    },
+    {
+     "id": "plank-3",
+     "file": "sounds/plank-3.mp3",
+     "status": "waiting",
+     "seconds": 0.58,
+     "hit": 0.19,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Hitting_wooden_pole.ogg",
+     "original": "Hitting wooden pole.ogg",
+     "match": 3.5,
+     "wave": "00000001111zrla964332222jhc765433321"
     }
    ],
    "when_uk": "Кладуть дерево, палуба корабля"
@@ -1211,6 +1695,50 @@
     }
    ],
    "when_uk": "Меч Петра в саду. Використовувати рідко"
+  },
+  {
+   "id": "bowstring",
+   "en": "Bowstring",
+   "uk": "Тятива лука",
+   "section": "work",
+   "mood": "sharp",
+   "when": "David and Jonathan, a psalm about arrows",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "bowstring-1",
+     "file": "sounds/bowstring-1.mp3",
+     "status": "waiting",
+     "seconds": 1.92,
+     "hit": 0.322,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Deep_twang_of_loose_bow_string.ogg",
+     "original": "Deep twang of loose bow string.ogg",
+     "match": 4.2,
+     "wave": "33333zvsmjhgfdb999887765565554554421"
+    },
+    {
+     "id": "bowstring-2",
+     "file": "sounds/bowstring-2.mp3",
+     "status": "waiting",
+     "seconds": 1.36,
+     "hit": 0.165,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Deep_twang_of_loose_bow_string.ogg",
+     "original": "Deep twang of loose bow string.ogg",
+     "match": 3.9,
+     "wave": "3334zsliedcbbbccdcccbbaa998776665543"
+    }
+   ],
+   "when_uk": "Давид і Йонатан, псалом про стріли"
   },
   {
    "id": "step-dirt",
@@ -1273,6 +1801,78 @@
    "when_uk": "Дорога між селами"
   },
   {
+   "id": "walk-gravel",
+   "en": "Walking on a gravel path",
+   "uk": "Хода гравійною стежкою",
+   "section": "road",
+   "mood": "calm",
+   "when": "The road to Emmaus, a journey",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "walk-gravel-1",
+     "file": "sounds/walk-gravel-1.mp3",
+     "status": "waiting",
+     "seconds": 9.07,
+     "hit": 1.308,
+     "loudness": -20.1,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "aldor",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Walking_in_a_mediterran.ogg",
+     "original": "Walking in a mediterran.ogg",
+     "match": 4.4,
+     "wave": "kmknitjjljnqlkzmlqmkkkjjmojntkigic95"
+    },
+    {
+     "id": "walk-gravel-2",
+     "file": "sounds/walk-gravel-2.mp3",
+     "status": "waiting",
+     "seconds": 7.97,
+     "hit": 5.428,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "aldor",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Walking_in_a_mediterran.ogg",
+     "original": "Walking in a mediterran.ogg",
+     "match": 4.4,
+     "wave": "lskjmkmkmlkntmrkojlsstplzklrpqthec85"
+    }
+   ],
+   "when_uk": "Дорога в Еммаус, подорож"
+  },
+  {
+   "id": "walk-leaves",
+   "en": "Walking through leaves",
+   "uk": "Хода по листю",
+   "section": "road",
+   "mood": "calm",
+   "when": "A forest, autumn, alone with God",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "walk-leaves-1",
+     "file": "sounds/walk-leaves-1.mp3",
+     "status": "waiting",
+     "seconds": 9.07,
+     "hit": 8.145,
+     "loudness": -25.2,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "Dsw4",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Walking_through_woods.ogg",
+     "original": "Walking through woods.ogg",
+     "match": 4.5,
+     "wave": "ppcbiaodb76b9az6b7ihmcddc9x9ehc7wf51"
+    }
+   ],
+   "when_uk": "Ліс, осінь, наодинці з Богом"
+  },
+  {
    "id": "step-stone",
    "en": "Step on stone",
    "uk": "Крок по каменю",
@@ -1331,6 +1931,62 @@
     }
    ],
    "when_uk": "Міська вулиця, двір храму"
+  },
+  {
+   "id": "steps-hall",
+   "en": "Footsteps in a stone hall",
+   "uk": "Кроки в кам’яній залі",
+   "section": "road",
+   "mood": "uneasy",
+   "when": "The high priest’s court, Pilate, a palace",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "steps-hall-1",
+     "file": "sounds/steps-hall-1.mp3",
+     "status": "waiting",
+     "seconds": 5.06,
+     "hit": 4.034,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Church_people_walking_steps_with_reverb.ogg",
+     "original": "Church people walking steps with reverb.ogg",
+     "match": 5.2,
+     "wave": "nloqrlnptlltmnqvopkjpnmknjmlzoilmmkd"
+    }
+   ],
+   "when_uk": "Двір первосвященника, Пилат, палац"
+  },
+  {
+   "id": "crowd",
+   "en": "Crowd in the distance",
+   "uk": "Натовп удалині",
+   "section": "road",
+   "mood": "uneasy",
+   "when": "A city gate, the feeding of the 5,000, a trial",
+   "kind": "loop",
+   "takes": [
+    {
+     "id": "crowd-1",
+     "file": "sounds/crowd-1.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Festival_concert_people_crowd.ogg",
+     "original": "Festival concert people crowd.ogg",
+     "match": 4.8,
+     "wave": "uytzvvsvtvttxvvvvuvtysutwtvvwtxtwyzu"
+    }
+   ],
+   "when_uk": "Міська брама, насичення п’яти тисяч, суд"
   },
   {
    "id": "step-wood",
@@ -1536,9 +2192,85 @@
      "original": "loop_water_03.ogg",
      "match": 3.0,
      "wave": "ifixohagdpkzed9khlchhiebibkecfdpfgdf"
+    },
+    {
+     "id": "water-3",
+     "file": "sounds/water-3.mp3",
+     "status": "waiting",
+     "seconds": 16.8,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Shallow_small_river_with_stony_riverbed.ogg",
+     "original": "Shallow small river with stony riverbed.ogg",
+     "match": 3.7,
+     "wave": "noqopoopnroqpnnzqnoppoononooooonopnn"
+    },
+    {
+     "id": "water-4",
+     "file": "sounds/water-4.mp3",
+     "status": "waiting",
+     "seconds": 16.5,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "Dirtslayer",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Hemlock_stream.ogg",
+     "original": "Hemlock stream.ogg",
+     "match": 3.2,
+     "wave": "lnutqzoqroplosqkliesngimqiunnmwnnplj"
+    },
+    {
+     "id": "water-5",
+     "file": "sounds/water-5.mp3",
+     "status": "waiting",
+     "seconds": 8.2,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Welling_rivulet_in_the_woods.ogg",
+     "original": "Welling rivulet in the woods.ogg",
+     "match": 3.4,
+     "wave": "pmkkomkloupnvoonzwkokpmrplorlmnqnypn"
     }
    ],
    "when_uk": "Потік, дерево з Псалма 1"
+  },
+  {
+   "id": "water-wheel",
+   "en": "Water at a mill wheel",
+   "uk": "Вода біля млинового колеса",
+   "section": "water",
+   "mood": "calm",
+   "when": "A village, work goes on",
+   "kind": "loop",
+   "takes": [
+    {
+     "id": "water-wheel-1",
+     "file": "sounds/water-wheel-1.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "Hastdutoene",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Zwischen_den_Wasserr%C3%A4dern.ogg",
+     "original": "Zwischen den Wasserrädern.ogg",
+     "match": 3.6,
+     "wave": "kkklklklkllkmlkllolkmnlomllklllzlkll"
+    }
+   ],
+   "when_uk": "Село, триває робота"
   },
   {
    "id": "shore",
@@ -1580,6 +2312,38 @@
      "original": "AMBSea_BeachWavesStonesBirds_LOOP_01.ogg",
      "match": 1.4,
      "wave": "wxxwvvwzuvutwwvwxzwwxwywxxwwtzxyxvzz"
+    },
+    {
+     "id": "shore-3",
+     "file": "sounds/shore-3.mp3",
+     "status": "waiting",
+     "seconds": 16.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "earthcalling",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+     "original": "On a pebble beach.ogg",
+     "match": 4.0,
+     "wave": "muhrqgiddospidlfglqzhllmpxhmhijlgchi"
+    },
+    {
+     "id": "shore-4",
+     "file": "sounds/shore-4.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "earthcalling",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Water_over_rocks_as_tide_recedes.ogg",
+     "original": "Water over rocks as tide recedes.ogg",
+     "match": 2.1,
+     "wave": "ztwxxzuxnquwyvttsvrukdgigkrihqpmdgii"
     }
    ],
    "when_uk": "Галілея, подорожі Павла"
@@ -1624,6 +2388,22 @@
      "original": "loop_rain.ogg",
      "match": 3.6,
      "wave": "momtrurznsrpqqsurptsvwsrsoxxprqqvruq"
+    },
+    {
+     "id": "rain-3",
+     "file": "sounds/rain-3.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "ezwa",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Rain_(1).ogg",
+     "original": "Rain (1).ogg",
+     "match": 3.2,
+     "wave": "rpprpsrorsurvuustuuuzttsuutttsrsttut"
     }
    ],
    "when_uk": "Ной, сумна або тиха сцена. Без грому"
@@ -1680,6 +2460,38 @@
      "original": "fire_loop.ogg",
      "match": 3.3,
      "wave": "uxxxryxxsuyuwvsxztvyytuxxuusuxzquwwu"
+    },
+    {
+     "id": "fire-2",
+     "file": "sounds/fire-2.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "ezwa",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg",
+     "original": "Dry grass burning in open fireplace.ogg",
+     "match": 4.9,
+     "wave": "oodciepcczdtfffjeddkgfdkciefefcglefd"
+    },
+    {
+     "id": "fire-3",
+     "file": "sounds/fire-3.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "aldor",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Barbecue.ogg",
+     "original": "Barbecue.ogg",
+     "match": 4.4,
+     "wave": "ididkeflhizkkmcngtejsflnlnhgkiamjnqn"
     }
    ],
    "when_uk": "Вогнище в Івана 18 і 21, жертовник"
@@ -1724,9 +2536,185 @@
      "original": "AMBForst_ForestBirds_OS_02.ogg",
      "match": 3.0,
      "wave": "bmrrrkxvroyznstttvwnmccbpjtdcba98654"
+    },
+    {
+     "id": "birds-3",
+     "file": "sounds/birds-3.mp3",
+     "status": "waiting",
+     "seconds": 9.24,
+     "hit": 6.334,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Birdsong_mild_sunny_day.ogg",
+     "original": "Birdsong mild sunny day.ogg",
+     "match": 4.1,
+     "wave": "npmqusnmkkljjlokklmnpmmlxtujmltztmd7"
+    },
+    {
+     "id": "birds-4",
+     "file": "sounds/birds-4.mp3",
+     "status": "waiting",
+     "seconds": 8.95,
+     "hit": 7.266,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "ezwa",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Gentle_breeze_and_birds_singing.ogg",
+     "original": "Gentle breeze and birds singing.ogg",
+     "match": 2.3,
+     "wave": "cedehnjjhgnntvsqunsqutqztlpnmvtmhc63"
     }
    ],
    "when_uk": "Ранок, творіння, ранок воскресіння"
+  },
+  {
+   "id": "dove",
+   "en": "Dove",
+   "uk": "Голуб",
+   "section": "nature",
+   "mood": "calm",
+   "when": "Noah’s dove, the baptism of Jesus, the temple",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "dove-1",
+     "file": "sounds/dove-1.mp3",
+     "status": "waiting",
+     "seconds": 2.43,
+     "hit": 1.728,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "mary905",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Dove_cooing.ogg",
+     "original": "Dove cooing.ogg",
+     "match": 4.5,
+     "wave": "132pquda7djoostuznvsorrvvzvneacba974"
+    },
+    {
+     "id": "dove-2",
+     "file": "sounds/dove-2.mp3",
+     "status": "waiting",
+     "seconds": 2.36,
+     "hit": 1.665,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "mary905",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Dove_cooing.ogg",
+     "original": "Dove cooing.ogg",
+     "match": 5.4,
+     "wave": "767879oskb68dinqmmturqlkwzxumga88742"
+    }
+   ],
+   "when_uk": "Голубка Ноя, хрещення Ісуса, храм"
+  },
+  {
+   "id": "bee",
+   "en": "Bee",
+   "uk": "Бджола",
+   "section": "nature",
+   "mood": "bright",
+   "when": "A garden, honey, Samson",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "bee-1",
+     "file": "sounds/bee-1.mp3",
+     "status": "waiting",
+     "seconds": 8.96,
+     "hit": 2.217,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "soerena",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Hummel_bee.ogg",
+     "original": "Hummel bee.ogg",
+     "match": 6.7,
+     "wave": "kppnpolvznymjfnnomnmtogfedefdedba753"
+    }
+   ],
+   "when_uk": "Сад, мед, Самсон"
+  },
+  {
+   "id": "gulls",
+   "en": "Seagulls",
+   "uk": "Чайки",
+   "section": "nature",
+   "mood": "bright",
+   "when": "A harbor, Paul sails",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "gulls-1",
+     "file": "sounds/gulls-1.mp3",
+     "status": "waiting",
+     "seconds": 2.46,
+     "hit": 0.304,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "avphillips",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Gull_1.ogg",
+     "original": "Gull 1.ogg",
+     "match": 4.4,
+     "wave": "svwxxxwvtmbbgdjhgeddzgksttsqofdmdeb5"
+    },
+    {
+     "id": "gulls-2",
+     "file": "sounds/gulls-2.mp3",
+     "status": "waiting",
+     "seconds": 1.34,
+     "hit": 0.914,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "avphillips",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Gull_1.ogg",
+     "original": "Gull 1.ogg",
+     "match": 4.2,
+     "wave": "dccbcchloopprtvwxyzyyyyyzzzzuhgfd973"
+    }
+   ],
+   "when_uk": "Гавань, Павло відпливає"
+  },
+  {
+   "id": "wind",
+   "en": "Wind",
+   "uk": "Вітер",
+   "section": "nature",
+   "mood": "uneasy",
+   "when": "The storm on the lake, Elijah, Pentecost",
+   "kind": "loop",
+   "takes": [
+    {
+     "id": "wind-1",
+     "file": "sounds/wind-1.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -29.6,
+     "licence": "CC0 1.0",
+     "credit": false,
+     "author": "胡蘿蔔",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:%E5%B8%95%E5%8D%A1%E9%A2%B1%E9%A2%A8%E9%80%BC%E8%BF%91%E4%B8%8B%E7%9A%84%E9%A2%A8%E8%81%B2.ogg",
+     "original": "帕卡颱風逼近下的風聲.ogg",
+     "match": 3.6,
+     "wave": "ga6766k89d9n6wg5pnnjdootzycb7676686i"
+    }
+   ],
+   "when_uk": "Буря на озері, Ілля, П’ятидесятниця"
   },
   {
    "id": "night",
@@ -1752,6 +2740,22 @@
      "original": "AMBForst_Night_LOOP_01.ogg",
      "match": 4.6,
      "wave": "wuxwwxxvwwzwwvxvvwwuvwvxzvvwvwvvyvvv"
+    },
+    {
+     "id": "night-2",
+     "file": "sounds/night-2.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "hc",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Country_night_noise.ogg",
+     "original": "Country night noise.ogg",
+     "match": 2.5,
+     "wave": "b9987inwzwpggcecbbdcedeofdfbegoqbcdd"
     }
    ],
    "when_uk": "Ніч: Никодим, пастухи, Гефсиманія"
@@ -1796,9 +2800,141 @@
      "original": "ANMLFarm_Sheep_OS_02.ogg",
      "match": 5.0,
      "wave": "8hjhjkghilnokllsxtwswxzxtyusvvnh9832"
+    },
+    {
+     "id": "sheep-3",
+     "file": "sounds/sheep-3.mp3",
+     "status": "waiting",
+     "seconds": 1.43,
+     "hit": 0.362,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "earthcalling",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg",
+     "original": "Sheep bleating.ogg",
+     "match": 5.8,
+     "wave": "6687dkozxywxxvtwvuwtuuutrssrpnnb7632"
+    },
+    {
+     "id": "sheep-4",
+     "file": "sounds/sheep-4.mp3",
+     "status": "waiting",
+     "seconds": 1.9,
+     "hit": 0.562,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "earthcalling",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg",
+     "original": "Sheep bleating.ogg",
+     "match": 5.7,
+     "wave": "98a89dozzyzyxxyyyxxwwwvwwvwvvuutsna3"
     }
    ],
    "when_uk": "Пастир, Луки 15, Івана 10"
+  },
+  {
+   "id": "goats",
+   "en": "Goats",
+   "uk": "Кози",
+   "section": "nature",
+   "mood": "bright",
+   "when": "A herd, the Day of Atonement",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "goats-1",
+     "file": "sounds/goats-1.mp3",
+     "status": "waiting",
+     "seconds": 8.58,
+     "hit": 3.172,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Herd_of_goats_bleating.ogg",
+     "original": "Herd of goats bleating.ogg",
+     "match": 7.0,
+     "wave": "csrecdendebdrzybdkwzwnrnkfekbnog8a94"
+    }
+   ],
+   "when_uk": "Отара, День викуплення"
+  },
+  {
+   "id": "flock",
+   "en": "Flock in a field",
+   "uk": "Отара в полі",
+   "section": "nature",
+   "mood": "calm",
+   "when": "Shepherds near Bethlehem, David",
+   "kind": "loop",
+   "takes": [
+    {
+     "id": "flock-1",
+     "file": "sounds/flock-1.mp3",
+     "status": "waiting",
+     "seconds": 20.0,
+     "hit": null,
+     "loudness": -28.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "earthcalling",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Corner_of_a_sheep_field_in_summer.ogg",
+     "original": "Corner of a sheep field in summer.ogg",
+     "match": 6.1,
+     "wave": "xqpj888888dzwp889888d987897xsj899989"
+    }
+   ],
+   "when_uk": "Пастухи біля Вифлеєма, Давид"
+  },
+  {
+   "id": "rooster",
+   "en": "Rooster crows",
+   "uk": "Півень співає",
+   "section": "nature",
+   "mood": "sharp",
+   "when": "Peter’s denial. Also morning in a village",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "rooster-1",
+     "file": "sounds/rooster-1.mp3",
+     "status": "waiting",
+     "seconds": 2.69,
+     "hit": 0.218,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "alys",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Medium_rooster_crowing.ogg",
+     "original": "Medium rooster crowing.ogg",
+     "match": 4.9,
+     "wave": "bkzyyzxwyyyyywwzyyyyzzyyyyxyxwmxykqh"
+    },
+    {
+     "id": "rooster-2",
+     "file": "sounds/rooster-2.mp3",
+     "status": "waiting",
+     "seconds": 2.15,
+     "hit": 0.414,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "alys",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Small_rooster_crowing.ogg",
+     "original": "Small rooster crowing.ogg",
+     "match": 5.9,
+     "wave": "bbbf89zzyyyyzyzyyicyzyxxyyyyyyc99953"
+    }
+   ],
+   "when_uk": "Зречення Петра. Також ранок у селі"
   },
   {
    "id": "leaves",
@@ -1843,6 +2979,66 @@
     }
    ],
    "when_uk": "Сад, хтось проходить повз"
+  },
+  {
+   "id": "twig",
+   "en": "Twig snaps",
+   "uk": "Ламається гілка",
+   "section": "nature",
+   "mood": "sharp",
+   "when": "Someone is near, a broken branch",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "twig-1",
+     "file": "sounds/twig-1.mp3",
+     "status": "waiting",
+     "seconds": 0.43,
+     "hit": 0.116,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Snapping_twig.ogg",
+     "original": "Snapping twig.ogg",
+     "match": 3.5,
+     "wave": "1233248fjzytyqmlcb764535233332312121"
+    },
+    {
+     "id": "twig-2",
+     "file": "sounds/twig-2.mp3",
+     "status": "waiting",
+     "seconds": 0.38,
+     "hit": 0.073,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Snapping_twig.ogg",
+     "original": "Snapping twig.ogg",
+     "match": 2.7,
+     "wave": "355d79zmifb7754322222211111121111100"
+    },
+    {
+     "id": "twig-3",
+     "file": "sounds/twig-3.mp3",
+     "status": "waiting",
+     "seconds": 0.37,
+     "hit": 0.089,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Snapping_twig.ogg",
+     "original": "Snapping twig.ogg",
+     "match": 3.1,
+     "wave": "11222728ztlhea8655433222222111211110"
+    }
+   ],
+   "when_uk": "Хтось поруч, зламана гілка"
   },
   {
    "id": "sail",
@@ -1912,9 +3108,81 @@
      "original": "bell_02.ogg",
      "match": 2.6,
      "wave": "xzsqnnjkiiighhiggfeecccbcbbbaa998764"
+    },
+    {
+     "id": "bell-3",
+     "file": "sounds/bell-3.mp3",
+     "status": "waiting",
+     "seconds": 7.3,
+     "hit": 0.536,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg",
+     "original": "Striking a bell 15cm large.ogg",
+     "match": 3.9,
+     "wave": "11zica987665544433333222222211111100"
     }
    ],
    "when_uk": "Добра новина, поворотний момент. Раз на фільм"
+  },
+  {
+   "id": "great-bell",
+   "en": "Great cathedral bell",
+   "uk": "Великий соборний дзвін",
+   "section": "accent",
+   "mood": "firm",
+   "when": "Church history, a solemn moment",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "great-bell-1",
+     "file": "sounds/great-bell-1.mp3",
+     "status": "waiting",
+     "seconds": 8.94,
+     "hit": 3.989,
+     "loudness": -20.0,
+     "licence": "CC0 1.0",
+     "credit": false,
+     "author": "Rongaman",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:ND_G1_Emmanuel.ogg",
+     "original": "ND G1 Emmanuel.ogg",
+     "match": 3.8,
+     "wave": "ozzyuwxvuutpqoxyxwywwvttqnoomlhee974"
+    }
+   ],
+   "when_uk": "Історія Церкви, урочиста мить"
+  },
+  {
+   "id": "church-bells",
+   "en": "Church bells ring",
+   "uk": "Церковні дзвони",
+   "section": "accent",
+   "mood": "bright",
+   "when": "A church, Reformation, a feast day",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "church-bells-1",
+     "file": "sounds/church-bells-1.mp3",
+     "status": "waiting",
+     "seconds": 8.88,
+     "hit": 5.385,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "Natalie",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Churchbells.ogg",
+     "original": "Churchbells.ogg",
+     "match": 4.1,
+     "wave": "qtyruvtyvzqrwxwvvvxsqyxrtqtrljejeb84"
+    }
+   ],
+   "when_uk": "Церква, Реформація, свято"
   },
   {
    "id": "whoosh",
@@ -2080,6 +3348,22 @@
      "original": "BDrumNew_hit_v3_rr2_Sum.wav",
      "match": 2.5,
      "wave": "wzhbcbacba9a777768665455544333233333"
+    },
+    {
+     "id": "thud-4",
+     "file": "sounds/thud-4.mp3",
+     "status": "waiting",
+     "seconds": 0.4,
+     "hit": 0.056,
+     "loudness": -20.0,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "gregoryweir",
+     "source": "Wikimedia Commons, from PDSounds.org",
+     "url": "https://commons.wikimedia.org/wiki/File:Dull_thud.ogg",
+     "original": "Dull thud.ogg",
+     "match": 2.7,
+     "wave": "4csxzzwtlmmjeddacebbbccddc8877532000"
     }
    ],
    "when_uk": "Падає щось важке, вирок"

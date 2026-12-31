@@ -4,11 +4,11 @@
 
 ## English
 
-97 short sounds of 46 kinds for Bible videos: pages, doors, footsteps, water, animals, bells and soft whooshes. All trimmed and brought to an even loudness.
+160 short sounds of 69 kinds for Bible videos: pages, doors, footsteps, water, wind, animals, tools, bells and soft whooshes. All trimmed and brought to an even loudness.
 
 **[Listen to them](https://eku279.github.io/sound-shelf/)**
 
-- **What you may do:** 73 sounds are CC0, so use them anywhere without credit. 24 are CC BY 4.0 and need one credit line. [CREDITS.md](CREDITS.md) lists them all and has that line. The code and texts are under the [MIT License](LICENSE).
+- **What you may do:** 136 sounds are CC0 or in the public domain, so use them anywhere without credit. 24 are CC BY 4.0 and need one credit line. [CREDITS.md](CREDITS.md) lists them all and has that line. The code and texts are under the [MIT License](LICENSE).
 - **What isn't here:** sirens, alarms, explosions, gunfire and thunder. Many people who see these videos live with air raids.
 - **Who made it:** AI (Claude) chose, trimmed and measured the sounds for the videos of Edison Wu in Odesa, Ukraine. In `shelf.json`, `status` shows which ones a person has listened to: `yes`, `no` or `waiting`.
 
@@ -25,15 +25,15 @@ python3 tools/shelf.py pick page-turn:3 thud --series topic-film
 
 One-time sounds are levelled to about −20 LUFS (their loudest tenth of a second) and loops to about −28 LUFS. A few very short or sharp ones stay lower, so that no peak goes above −3 dBFS. Set the level in your own mix.
 
-To change the shelf, edit `shelf.json` and run `python3 tools/check.py`.
+To change the shelf, edit `shelf.json`, then run `python3 tools/credits.py` and `python3 tools/check.py`.
 
 ## Українська
 
-97 коротких звуків для біблійних відео, 46 видів: сторінки, двері, кроки, вода, тварини, дзвони й м’який шум повітря. Усі обрізані й вирівняні за гучністю.
+160 коротких звуків для біблійних відео, 69 видів: сторінки, двері, кроки, вода, вітер, тварини, знаряддя, дзвони й м’який шум повітря. Усі обрізані й вирівняні за гучністю.
 
 **[Послухати](https://eku279.github.io/sound-shelf/)**
 
-- **Що можна робити:** 73 звуки мають ліцензію CC0, тож їх можна використовувати будь-де без згадки автора. Ще 24 мають ліцензію CC BY 4.0, і для них в описі відео потрібен рядок з автором, джерелом, ліцензією та змінами. Готовий рядок і весь список є в [CREDITS.md](CREDITS.md). Код і тексти мають [ліцензію MIT](LICENSE).
+- **Що можна робити:** 136 звуків мають ліцензію CC0 або є суспільним надбанням, тож їх можна використовувати будь-де без згадки автора. Ще 24 мають ліцензію CC BY 4.0, і для них в описі відео потрібен рядок з автором, джерелом, ліцензією та змінами. Готовий рядок і весь список є в [CREDITS.md](CREDITS.md). Код і тексти мають [ліцензію MIT](LICENSE).
 - **Чого тут немає:** сирен, тривог, вибухів, пострілів і грому. Багато глядачів живуть під повітряними тривогами.
 - **Хто це зробив:** штучний інтелект (Claude) вибрав, обрізав і виміряв ці звуки для відео Едісона Ву з Одеси. У файлі `shelf.json` поле `status` показує, чи звук уже послухала людина: `yes` (підходить), `no` (не підходить) або `waiting` (ще ні).
 
