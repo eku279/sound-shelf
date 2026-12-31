@@ -29,7 +29,7 @@ for g in shelf['groups']:
         files.add(f)
         if f.parent != SOUNDS or not f.is_file() or f.stat().st_size < 500: bad.append(f'{i}: no sound file in sounds/')
         if t['status'] not in ('yes', 'no', 'waiting'): bad.append(f'{i}: status')
-        if t['licence'] not in ('CC0 1.0', 'Public domain', 'CC BY 4.0') or t['credit'] != (t['licence'] == 'CC BY 4.0'): bad.append(f'{i}: licence')
+        if t['licence'] not in ('CC0 1.0', 'Public domain', 'CC BY 4.0', 'AI-made') or t['credit'] != (t['licence'] == 'CC BY 4.0'): bad.append(f'{i}: licence')
         if not t['url'].startswith('https://'): bad.append(f'{i}: source')
         if not re.fullmatch('[0-9a-z]{36}', t['wave']): bad.append(f'{i}: wave')
         if not number(sec) or not 0 < sec <= (10 if g['kind'] == 'shot' else 20): bad.append(f'{i}: length')

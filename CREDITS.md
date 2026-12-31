@@ -161,6 +161,7 @@ Thank you to the people who gave these away.
 | twig-1 | Snapping twig.ogg | stephan | Public domain | [Wikimedia Commons, from PDSounds.org](https://commons.wikimedia.org/wiki/File:Snapping_twig.ogg) |
 | twig-2 | Snapping twig.ogg | stephan | Public domain | [Wikimedia Commons, from PDSounds.org](https://commons.wikimedia.org/wiki/File:Snapping_twig.ogg) |
 | twig-3 | Snapping twig.ogg | stephan | Public domain | [Wikimedia Commons, from PDSounds.org](https://commons.wikimedia.org/wiki/File:Snapping_twig.ogg) |
+| ship-1 | Mixed for this shelf from creak-1, creak-2, creak-4, plank-3 and shore-3: slowed creaks over water | stephan, earthcalling; Kenney (CC0) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Creaky_wooden_casket.ogg) |
 | bell-1 | Bienenkorbglocke.1133.Hz.ogg | Membeth | CC0 1.0 | [Bienenkorbglocke 1133 Hz, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bienenkorbglocke.1133.Hz.ogg) |
 | bell-2 | bell_02.ogg | pack in the CC0 collection by lavender.pet | CC0 1.0 | [100-CC0-SFX](https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds) |
 | bell-3 | Striking a bell 15cm large.ogg | stephan | Public domain | [Wikimedia Commons, from PDSounds.org](https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg) |
@@ -179,6 +180,18 @@ Thank you to the people who gave these away.
 | tick-1 | switch38.wav | Kenney (kenney.nl) | CC0 1.0 | [Kenney UI Audio](https://github.com/Calinou/kenney-ui-audio) |
 | tick-2 | switch20.wav | Kenney (kenney.nl) | CC0 1.0 | [Kenney UI Audio](https://github.com/Calinou/kenney-ui-audio) |
 | tick-3 | fs384187.ogg | malle99 | CC0 1.0 | [Freesound, through Barty-Bart/motion-graphics](https://freesound.org/people/malle99/sounds/384187/) |
+
+## Sounds made with AI
+
+No free recording was found for these, so Google Gemini made them. They are not recordings of the real thing: say so if somebody asks.
+They need no credit line. Google claims no ownership of them, but its terms do not allow using them to develop AI models: https://policies.google.com/terms
+
+| Sound | Origin | Made with |
+|---|---|---|
+| sling-1 | Sound of a short AI video, December 2026 | Google Gemini |
+| sling-2 | Sound of a short AI video, December 2026 | Google Gemini |
+| donkey-1 | Sound of a short AI video, December 2026 | Google Gemini |
+| donkey-2 | Sound of a short AI video, December 2026 | Google Gemini |
 
 Most CC0 files were found through [free-sfx-library](https://github.com/Robj1925/free-sfx-library), which records the license of each source.
 The public domain recordings come from Wikimedia Commons, where most were saved from the former site PDSounds.org.

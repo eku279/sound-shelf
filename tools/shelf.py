@@ -45,7 +45,7 @@ def pick(shelf, wishes, series='', day=None, credit=False, waiting=False):
         for i in range(n):
             t = takes[(start + i) % len(takes)]
             sounds.append({'sound': name, 'id': t['id'], 'path': str(HERE / t['file']), 'kind': groups[name]['kind'],
-                           'seconds': t['seconds'], 'hit': t['hit'], 'loudness': t['loudness'], 'credit': t['credit']})
+                           'seconds': t['seconds'], 'hit': t['hit'], 'loudness': t['loudness'], 'credit': t['credit'], 'ai': t['licence'] == 'AI-made'})
     need = any(s['credit'] for s in sounds)
     return {'sounds': sounds, 'missing': missing, 'credit_line': shelf['attribution'] if need else None}
 

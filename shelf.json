@@ -1741,6 +1741,50 @@
    "when_uk": "Давид і Йонатан, псалом про стріли"
   },
   {
+   "id": "sling",
+   "en": "Sling whirls and lets go",
+   "uk": "Праща крутиться й випускає камінь",
+   "section": "work",
+   "mood": "sharp",
+   "when": "David and Goliath. Use rarely",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "sling-1",
+     "file": "sounds/sling-1.mp3",
+     "status": "waiting",
+     "seconds": 1.82,
+     "hit": 1.448,
+     "loudness": -20.0,
+     "licence": "AI-made",
+     "credit": false,
+     "author": "AI (Google Gemini)",
+     "source": "Google Gemini",
+     "url": "https://gemini.google.com/",
+     "original": "Sound of a short AI video, December 2026",
+     "match": 4.4,
+     "wave": "35c7337648436a43433336gi6459zmb65332"
+    },
+    {
+     "id": "sling-2",
+     "file": "sounds/sling-2.mp3",
+     "status": "waiting",
+     "seconds": 2.72,
+     "hit": 1.448,
+     "loudness": -20.0,
+     "licence": "AI-made",
+     "credit": false,
+     "author": "AI (Google Gemini)",
+     "source": "Google Gemini",
+     "url": "https://gemini.google.com/",
+     "original": "Sound of a short AI video, December 2026",
+     "match": 4.7,
+     "wave": "4c737484a543337i65hze54310003r7e3432"
+    }
+   ],
+   "when_uk": "Давид і Голіят. Використовувати рідко"
+  },
+  {
    "id": "step-dirt",
    "en": "Step on earth",
    "uk": "Крок по землі",
@@ -2865,6 +2909,50 @@
    "when_uk": "Отара, День викуплення"
   },
   {
+   "id": "donkey",
+   "en": "Donkey brays",
+   "uk": "Осел реве",
+   "section": "nature",
+   "mood": "bright",
+   "when": "Balaam, Jesus rides into Jerusalem",
+   "kind": "shot",
+   "takes": [
+    {
+     "id": "donkey-1",
+     "file": "sounds/donkey-1.mp3",
+     "status": "waiting",
+     "seconds": 3.14,
+     "hit": 0.176,
+     "loudness": -20.0,
+     "licence": "AI-made",
+     "credit": false,
+     "author": "AI (Google Gemini)",
+     "source": "Google Gemini",
+     "url": "https://gemini.google.com/",
+     "original": "Sound of a short AI video, December 2026",
+     "match": 4.3,
+     "wave": "7tttsoxsstttuttsg565zuvtsd55xvtttsj5"
+    },
+    {
+     "id": "donkey-2",
+     "file": "sounds/donkey-2.mp3",
+     "status": "waiting",
+     "seconds": 2.62,
+     "hit": 0.152,
+     "loudness": -20.0,
+     "licence": "AI-made",
+     "credit": false,
+     "author": "AI (Google Gemini)",
+     "source": "Google Gemini",
+     "url": "https://gemini.google.com/",
+     "original": "Sound of a short AI video, December 2026",
+     "match": 5.1,
+     "wave": "5yxvxwmzxxwxwwwwwuutrtso533444689a52"
+    }
+   ],
+   "when_uk": "Валаам, в’їзд Ісуса в Єрусалим"
+  },
+  {
    "id": "flock",
    "en": "Flock in a field",
    "uk": "Отара в полі",
@@ -3067,6 +3155,34 @@
     }
    ],
    "when_uk": "Корабель під вітрилом, прапор табору"
+  },
+  {
+   "id": "ship",
+   "en": "Ship’s timbers in a storm",
+   "uk": "Корабель скрипить у бурю",
+   "section": "water",
+   "mood": "uneasy",
+   "when": "Jonah, Paul in the storm, the boat on the lake",
+   "kind": "loop",
+   "takes": [
+    {
+     "id": "ship-1",
+     "file": "sounds/ship-1.mp3",
+     "status": "waiting",
+     "seconds": 16.0,
+     "hit": null,
+     "loudness": -30.3,
+     "licence": "Public domain",
+     "credit": false,
+     "author": "stephan, earthcalling; Kenney (CC0)",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Creaky_wooden_casket.ogg",
+     "original": "Mixed for this shelf from creak-1, creak-2, creak-4, plank-3 and shore-3: slowed creaks over water",
+     "match": 4.1,
+     "wave": "f9uknotwzf5behtffmlruw545sgoowzeb8f6"
+    }
+   ],
+   "when_uk": "Йона, Павло в бурі, човен на озері"
   },
   {
    "id": "bell",

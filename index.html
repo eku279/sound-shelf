@@ -82,11 +82,11 @@ footer{border-top:1px solid var(--line);padding-block:22px;color:var(--soft);fon
 <script>
 {
 const T={en:{player:'Player',load:'The list of sounds didn’t load. Reload the page.',dbfail:'Your earlier choices didn’t load. Reload the page.',home:'All projects',title:'Sound shelf',intro:'Free sounds for Bible videos. Tap a waveform to hear it.',done:'That was the last one here. All of these have an answer.',q:'Search: water, door, Jonah…',all:'All',play:'Play',stop:'Stop',next:'Next',start:'Start listening',keep:'Keep',drop:'Drop',none:'No sound found. Try another word.',loop:'loop',take:'take',
- credit:'needs a credit line',prog:(a,b,c)=>`${a} of ${b} decided, ${c} dropped`,count:(a,b)=>`${b} sounds of ${a} kinds, about 1 to 20 seconds each`,fail:'This sound didn’t load. Tap it again.',save:'Your choice wasn’t saved. Check the internet and tap again.',
- lic:'Most sounds are CC0 or in the public domain: use them anywhere, no credit needed. The ones marked “needs a credit line” are CC BY 4.0: put this line in the description:',made:'Chosen, trimmed and measured by AI (Claude) for Edison Wu’s videos. The exact source of each sound is in CREDITS.md.'},
+ credit:'needs a credit line',ai:'made with AI',prog:(a,b,c)=>`${a} of ${b} decided, ${c} dropped`,count:(a,b)=>`${b} sounds of ${a} kinds, about 1 to 20 seconds each`,fail:'This sound didn’t load. Tap it again.',save:'Your choice wasn’t saved. Check the internet and tap again.',
+ lic:'Most sounds are CC0 or in the public domain: use them anywhere, no credit needed. A few were made with AI (Google Gemini) and are marked. The ones marked “needs a credit line” are CC BY 4.0: put this line in the description:',made:'Chosen, trimmed and measured by AI (Claude) for Edison Wu’s videos. The exact source of each sound is in CREDITS.md.'},
 uk:{player:'Програвач',load:'Список звуків не завантажився. Онови сторінку.',dbfail:'Попередні відповіді не завантажилися. Онови сторінку.',home:'Усі проєкти',title:'Полиця звуків',intro:'Безкоштовні звуки для біблійних відео. Торкнися хвилі, щоб послухати.',done:'Це був останній звук тут. Рішення є щодо кожного.',q:'Пошук: вода, двері, Йона…',all:'Усі',play:'Слухати',stop:'Стоп',next:'Далі',start:'Почати слухати',keep:'Лишити',drop:'Прибрати',none:'Нічого не знайдено. Спробуй інше слово.',loop:'повтор',take:'варіант',
- credit:'треба вказати автора',prog:(a,b,c)=>`Вирішено: ${a} з ${b}, прибрано: ${c}`,count:(a,b)=>`Звуків: ${b}, видів: ${a}. Кожен триває до 20 секунд`,fail:'Звук не завантажився. Торкнися ще раз.',save:'Вибір не збережено. Перевір інтернет і торкнися ще раз.',
- lic:'Більшість звуків мають ліцензію CC0 або є суспільним надбанням: їх можна використовувати будь-де, автора вказувати не треба. Звуки з позначкою «треба вказати автора» мають ліцензію CC BY 4.0: додай в опис відео цей рядок:',made:'Звуки вибрав, обрізав і виміряв штучний інтелект (Claude) для відео Едісона Ву. Точне джерело кожного звуку є у файлі CREDITS.md.'}};
+ credit:'треба вказати автора',ai:'створив ШІ',prog:(a,b,c)=>`Вирішено: ${a} з ${b}, прибрано: ${c}`,count:(a,b)=>`Звуків: ${b}, видів: ${a}. Кожен триває до 20 секунд`,fail:'Звук не завантажився. Торкнися ще раз.',save:'Вибір не збережено. Перевір інтернет і торкнися ще раз.',
+ lic:'Більшість звуків мають ліцензію CC0 або є суспільним надбанням: їх можна використовувати будь-де, автора вказувати не треба. Кілька звуків створив ШІ (Google Gemini), вони позначені. Звуки з позначкою «треба вказати автора» мають ліцензію CC BY 4.0: додай в опис відео цей рядок:',made:'Звуки вибрав, обрізав і виміряв штучний інтелект (Claude) для відео Едісона Ву. Точне джерело кожного звуку є у файлі CREDITS.md.'}};
 const $=s=>document.querySelector(s),el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e},NS='http://www.w3.org/2000/svg';
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 let L=store.get('site-lang')==='uk'?'uk':'en',S,all=[],cur=-1,sec='',marks={},db=null,playing=false,want=0;
@@ -104,14 +104,14 @@ function rows(){
   for(const g of gs){n++;const pads=el('div',{className:'pads'});
    g.takes.forEach((t,i)=>{const b=el('button',{type:'button',className:'pad'},wave(t.wave),el('b'),el('i',{textContent:(t.credit&&!g.takes.every(y=>y.credit)?'CC BY, ':'')+time(t)}));b.dataset.id=t.id;
     b.onclick=()=>{const k=all.findIndex(x=>x.t===t);k===cur&&playing?stop():play(k)};pads.append(b)});
-   box.append(el('div',{className:'g'},el('div',{},el('h3',{textContent:g[L]}),el('p',{textContent:(L==='uk'?g.when_uk:g.when)+(g.takes.length&&g.takes.every(t=>t.credit)?` (${T[L].credit})`:'')})),pads))}}
+   box.append(el('div',{className:'g'},el('div',{},el('h3',{textContent:g[L]}),el('p',{textContent:(L==='uk'?g.when_uk:g.when)+(g.takes.length&&g.takes.every(t=>t.credit)?` (${T[L].credit})`:g.takes.length&&g.takes.every(t=>t.licence==='AI-made')?` (${T[L].ai})`:'')})),pads))}}
  $('#none').hidden=n>0;paint()}
 function paint(){
  for(const b of document.querySelectorAll('.pad')){const x=all.find(y=>y.t.id===b.dataset.id),m=sum(x.t);b.classList.toggle('on',all[cur]===x);b.setAttribute('aria-pressed',all[cur]===x&&playing);b.classList.toggle('no',m==='no');
   b.children[1].textContent=m==='yes'?'✓':m==='no'?'✕':'';b.children[1].hidden=!m;
   b.setAttribute('aria-label',`${x.g[L]}, ${T[L].take} ${x.n}${m==='yes'?', '+T[L].keep:m==='no'?', '+T[L].drop:''}`)}
  const c=all[cur],t=T[L],B=$('#btns');$('#now strong').textContent=c?`${c.g[L]} ${c.g.takes.length>1?c.n:''}`:t.title;
- $('#now span').textContent=c?[time(c.t),c.g.kind==='loop'?t.loop:'',c.t.credit?t.credit:''].filter(Boolean).join(', '):'';
+ $('#now span').textContent=c?[time(c.t),c.g.kind==='loop'?t.loop:'',c.t.credit?t.credit:c.t.licence==='AI-made'?t.ai:''].filter(Boolean).join(', '):'';
  const mk=(id,txt,f,o={})=>{let b=B.querySelector('#'+id);if(!b){b=el('button',{type:'button',id});B.append(b)}b.textContent=txt;b.onclick=f;b.className=o.go?'go':'';o.p===undefined?b.removeAttribute('aria-pressed'):b.setAttribute('aria-pressed',o.p);b.hidden=!!o.hide;return b};
  const m=c&&sum(c.t);
  mk('bp',!c?t.start:playing?t.stop:t.play,()=>!c?play(Math.max(0,after())):playing?stop():play(cur),{go:!c});
