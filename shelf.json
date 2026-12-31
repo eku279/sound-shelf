@@ -2578,7 +2578,7 @@
    "uk": "Голуб",
    "section": "nature",
    "mood": "calm",
-   "when": "Noah’s dove, the baptism of Jesus, the temple",
+   "when": "Noah’s dove, birds for sale in the temple",
    "kind": "shot",
    "takes": [
     {
@@ -2614,7 +2614,7 @@
      "wave": "767879oskb68dinqmmturqlkwzxumga88742"
     }
    ],
-   "when_uk": "Голубка Ноя, хрещення Ісуса, храм"
+   "when_uk": "Голубка Ноя, продаж птахів у храмі"
   },
   {
    "id": "bee",
