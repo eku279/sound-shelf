@@ -6,7 +6,7 @@
 
 165 short sounds of 72 kinds for Bible videos: pages, doors, footsteps, water, wind, animals, tools, bells and soft whooshes. All trimmed and brought to an even loudness.
 
-**[Listen to them](https://eku279.github.io/sound-shelf/)**
+**[Listen to them](https://edisonwu.org/sound-shelf/)**
 
 - **What you may do:** 137 sounds are CC0 or in the public domain, so use them anywhere without credit. 24 are CC BY 4.0 and need one credit line. 4 (the donkey and the sling) were made with Google Gemini: no credit is needed, but Google’s terms don’t allow using them to develop AI models. [CREDITS.md](CREDITS.md) lists them all and has that line. The code and texts are under the [MIT License](LICENSE).
 - **What isn't here:** sirens, alarms, explosions, gunfire and thunder. Many people who see these videos live with air raids.
@@ -31,10 +31,10 @@ To change the shelf, edit `shelf.json`, then run `python3 tools/credits.py` and 
 
 165 коротких звуків для біблійних відео, 72 види: сторінки, двері, кроки, вода, вітер, тварини, знаряддя, дзвони й м’який шум повітря. Усі обрізані й вирівняні за гучністю.
 
-**[Послухати](https://eku279.github.io/sound-shelf/)**
+**[Послухати](https://edisonwu.org/sound-shelf/)**
 
 - **Що можна робити:** 137 звуків мають ліцензію CC0 або є суспільним надбанням, тож їх можна використовувати будь-де без згадки автора. Ще 24 мають ліцензію CC BY 4.0, і для них в описі відео потрібен рядок з автором, джерелом, ліцензією та змінами. Ще 4 звуки (осел і праща) створив Google Gemini: автора вказувати не треба, але умови Google не дозволяють розробляти на них моделі ШІ. Готовий рядок і весь список є в [CREDITS.md](CREDITS.md). Код і тексти мають [ліцензію MIT](LICENSE).
 - **Чого тут немає:** сирен, тривог, вибухів, пострілів і грому. Багато глядачів живуть під повітряними тривогами.
 - **Хто це зробив:** штучний інтелект (Claude) вибрав, обрізав і виміряв ці звуки для відео Едісона Ву з Одеси. Він схвалив збірку загалом, а не кожен звук окремо. У файлі `shelf.json` поле `status` показує, які звуки видає скрипт: `yes` (у користуванні), `no` (вилучено) або `waiting` (новий звук або комп’ютерна перевірка не впевнена, тож спершу має послухати людина).
 
-More free pages · Інші безкоштовні сторінки: [eku279.github.io](https://eku279.github.io/)
+More free pages · Інші безкоштовні сторінки: [edisonwu.org](https://edisonwu.org/)
